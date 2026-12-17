@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "Kavita",
+    "slug": "kavita-react",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#000000",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "ios": {
+      "bundleIdentifier": "com.kavitareact.app",
+      "supportsTablet": true,
+      "config": {
+        "usesNonExemptEncryption": false
+      },
+      "infoPlist": {
+        "CFBundleDevelopmentRegion": "fr",
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true
+        },
+        "NSLocalNetworkUsageDescription": "Permet de joindre votre serveur Kavita sur le réseau local.",
+        "NSCameraUsageDescription": "Permet de prendre une photo à envoyer à votre serveur Kavita.",
+        "NSMicrophoneUsageDescription": "Permet d'enregistrer le son d'une vidéo envoyée à votre serveur Kavita.",
+        "NSPhotoLibraryAddUsageDescription": "Permet d'enregistrer une image de Kavita dans vos photos."
+      }
+    },
+    "android": {
+      "package": "com.kavitareact.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#10261d",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "allowBackup": false,
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 160,
+          "backgroundColor": "#000000"
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ]
+  }
+}
