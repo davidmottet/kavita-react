@@ -94,6 +94,13 @@ export function WebScreen({ server, onChangeServer }: Props) {
   const handleNavigation = (event: WebViewNavigation) => {
     if (!/^https?:/i.test(event.url)) return;
     const before = phase.current;
+    // Android ne soumet pas les formulaires POST à decideNavigation : un livre piégé pourrait ainsi
+    // afficher une fausse page de connexion. On revient au serveur.
+    if (!before.active && !isOnServer(event.url, server)) {
+      webView.current?.stopLoading();
+      restart();
+      return;
+    }
     if (!event.loading) phase.current = settlePhase(event.url, server, before);
 
     // Après connexion, « Retour » repasserait par /login, qui renvoie aussitôt à l'accueil.
@@ -235,7 +242,7 @@ export function WebScreen({ server, onChangeServer }: Props) {
         {showServerBar && (
           <View style={styles.bar}>
             <Text numberOfLines={1} style={styles.host}>
-              {new URL(server).host}
+              {new URL(isOnServer(page.url, server) ? server : page.url).host}
             </Text>
             <Pressable accessibilityRole="button" hitSlop={8} onPress={restart}>
               <Text style={styles.change}>{strings.web.reload}</Text>

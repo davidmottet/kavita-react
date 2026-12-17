@@ -61,6 +61,11 @@ export function decideNavigation(
   const { url } = request;
   if (/^(about|blob):/i.test(url)) return { action: 'allow', phase };
 
+  const isWeb = /^https?:/i.test(url);
+  // Une iframe (dans un livre, par exemple) ne doit jamais ouvrir la phase « auth » ni le navigateur.
+  // Android ne renseigne pas isTopFrame : seul un « false » explicite désigne une iframe.
+  if (request.isTopFrame === false) return { action: isWeb ? 'allow' : 'block', phase };
+
   const path = serverPath(url, server);
   if (path !== null) {
     if (/^oidc\/(login|logout)/.test(path)) return { action: 'allow', phase: { active: true, leftServer: false } };
@@ -69,9 +74,6 @@ export function decideNavigation(
     return { action: 'allow', phase };
   }
 
-  const isWeb = /^https?:/i.test(url);
-  // Android ne renseigne pas isTopFrame : seul un « false » explicite désigne une iframe.
-  if (request.isTopFrame === false) return { action: isWeb ? 'allow' : 'block', phase };
   if (isWeb && phase.active) return { action: 'allow', phase: { active: true, leftServer: true } };
   return { action: isExternalUrl(url) ? 'external' : 'block', phase };
 }

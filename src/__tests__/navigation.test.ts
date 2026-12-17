@@ -49,6 +49,12 @@ test('iframes tolérées, mais isTopFrame absent (Android) vaut page principale'
   expect(action('https://tiers.fr/', IDLE, undefined)).toBe('external');
 });
 
+test('une iframe ne peut pas ouvrir la phase d’authentification', () => {
+  const frame = decideNavigation({ url: `${SERVER}oidc/login`, isTopFrame: false }, SERVER, IDLE);
+  expect(frame).toEqual({ action: 'allow', phase: IDLE });
+  expect(action(`${SERVER}api/oauth/start`, IDLE, false)).toBe('allow');
+});
+
 test('connexion OIDC : le fournisseur reste dans l’appli, puis les liens ressortent', () => {
   let phase = decideNavigation({ url: `${SERVER}oidc/login` }, SERVER, IDLE).phase;
   // Fin de chargement tardive de /login, après la redirection automatique.

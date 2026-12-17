@@ -51,6 +51,7 @@ Un build iOS sur appareil exige un compte Apple Developer payant. Avant le premi
 - Pas de lecture hors ligne : Kavita n'a pas de service worker.
 - Les téléchargements depuis l'interface ne fonctionnent pas : Kavita les produit en `blob:`, que la WebView ne sait pas enregistrer.
 - L'authentification HTTP Basic devant Kavita n'est pas prise en charge.
-- Les certificats auto-signés sont refusés. Utilisez un certificat reconnu, ou HTTP sur le réseau local.
+- Les certificats auto-signés sont refusés. Utilisez un certificat reconnu, ou HTTP si l'appareil ne quitte pas votre réseau.
+- En HTTP, rien ne prouve l'identité du serveur : sur un Wi-Fi inconnu, un tiers peut répondre à sa place et voler la session. Hors de chez vous, utilisez HTTPS.
 - Certains fournisseurs OIDC, dont Google, refusent les WebViews.
 - `NSAllowsArbitraryLoads` (HTTP vers n'importe quel hôte) devra être justifié auprès d'Apple pour une publication sur l'App Store.

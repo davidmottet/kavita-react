@@ -15,6 +15,7 @@ jest.mock('react-native-webview', () => {
       mockWebView.props = props;
       useImperativeHandle(props.ref, () => ({
         goBack: jest.fn(),
+        stopLoading: jest.fn(),
         injectJavaScript: (script: string) => mockWebView.injected.push(script),
       }));
       return null;
@@ -118,4 +119,19 @@ test('page étrangère ou 4xx sur l’adresse du serveur : on peut en sortir', a
   expect(screen.queryByText('Changer de serveur')).toBeNull();
   await emit('onHttpError', { nativeEvent: { statusCode: 404 } });
   expect(screen.getByText('Recharger')).toBeTruthy();
+});
+
+test('page externe arrivée sans contrôle (POST sur Android) : retour au serveur', async () => {
+  await visit(`${SERVER}home`);
+  await visit('https://pirate.example/');
+  expect(screen.queryByText('pirate.example')).toBeNull();
+  expect(mockWebView.props?.source.uri).toBe(SERVER);
+});
+
+test('pendant une connexion OIDC, la barre nomme le site réellement affiché', async () => {
+  await visit(`${SERVER}login`);
+  await act(async () => void mockWebView.props?.onShouldStartLoadWithRequest?.({ url: `${SERVER}oidc/login` }));
+  await visit('https://auth.example/authorize');
+  expect(screen.getByText('auth.example')).toBeTruthy();
+  expect(mockWebView.props?.source.uri).toBe(SERVER);
 });
