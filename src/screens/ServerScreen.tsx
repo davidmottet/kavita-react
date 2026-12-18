@@ -1,9 +1,10 @@
 import { useState } from 'react';
-import { Alert, KeyboardAvoidingView, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Alert, KeyboardAvoidingView, Linking, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Button } from '../components/Button';
 import { isPrivateHost, parseServerInput } from '../lib/serverUrl';
+import { PRIVACY_URL } from '../links';
 import { validateServer, type ValidationResult } from '../lib/validateServer';
 import { probeMessages, strings } from '../strings';
 import { colors } from '../theme';
@@ -37,9 +38,8 @@ export function ServerScreen({ initialUrl, onConnect }: Props) {
   const [failure, setFailure] = useState<Failure | null>(null);
 
   const connect = async (url: string) => {
-    // HTTP vers un hôte public : seulement si l'utilisateur a lui-même écrit http://.
-    const askedForHttp = parseServerInput(text)?.[0]?.startsWith('http:');
-    if (url.startsWith('http:') && !askedForHttp && !isPrivateHost(url) && !(await confirmInsecure(url))) return;
+    // HTTP vers un hôte public : toujours après confirmation, même si l'utilisateur a écrit http://.
+    if (url.startsWith('http:') && !isPrivateHost(url) && !(await confirmInsecure(url))) return;
     try {
       await onConnect(url);
     } catch {
@@ -60,7 +60,8 @@ export function ServerScreen({ initialUrl, onConnect }: Props) {
     try {
       const result = await validateServer(candidates);
       if (!result.ok) {
-        setFailure({ message: describe(result), url: result.url });
+        // Pas de « Continuer quand même » vers un site qui n'est pas Kavita : l'appli n'est pas un navigateur.
+        setFailure({ message: describe(result), url: result.reason === 'notKavita' ? undefined : result.url });
         return;
       }
       await connect(result.url);
@@ -120,6 +121,18 @@ export function ServerScreen({ initialUrl, onConnect }: Props) {
           {bypassUrl && (
             <Button label={strings.server.continueAnyway} onPress={() => connect(bypassUrl)} disabled={busy} secondary />
           )}
+          <View style={styles.footer}>
+            <Text style={styles.disclaimer}>{strings.server.disclaimer}</Text>
+            <Pressable
+              accessibilityRole="link"
+              hitSlop={8}
+              onPress={() => {
+                Linking.openURL(PRIVACY_URL).catch(() => Alert.alert(strings.web.linkFailed));
+              }}
+            >
+              <Text style={styles.link}>{strings.server.privacy}</Text>
+            </Pressable>
+          </View>
         </View>
       </ScrollView>
     </KeyboardAvoidingView>
@@ -132,6 +145,9 @@ const styles = StyleSheet.create({
   column: { width: '100%', maxWidth: 420, gap: 14 },
   title: { color: colors.text, fontSize: 28, fontWeight: '700' },
   intro: { color: colors.muted, fontSize: 16, lineHeight: 23, marginBottom: 6 },
+  footer: { marginTop: 18, gap: 10, alignItems: 'center' },
+  disclaimer: { color: colors.muted, fontSize: 13, lineHeight: 18, textAlign: 'center' },
+  link: { color: colors.accent, fontSize: 14, fontWeight: '600' },
   input: {
     minHeight: 50,
     borderRadius: 10,

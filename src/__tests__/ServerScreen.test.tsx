@@ -1,7 +1,8 @@
 import { act, fireEvent, render, screen } from '@testing-library/react-native';
-import { Alert } from 'react-native';
+import { Alert, Linking } from 'react-native';
 
 import { validateServer } from '../lib/validateServer';
+import { PRIVACY_URL } from '../links';
 import { ServerScreen } from '../screens/ServerScreen';
 
 jest.mock('../lib/validateServer');
@@ -36,15 +37,15 @@ test('saisie invalide : aucun appel réseau', async () => {
   expect(validate).not.toHaveBeenCalled();
 });
 
-test.each(['k.fr', 'https://k.fr'])('%s ramené à HTTP : confirmation exigée', async (text) => {
+test.each(['k.fr', 'https://k.fr', 'http://k.fr'])('%s vers un hôte public en HTTP : confirmation exigée', async (text) => {
   validate.mockResolvedValue({ ok: true, url: 'http://k.fr/' });
   await submit(text);
   expect(Alert.alert).toHaveBeenCalled();
   expect(onConnect).not.toHaveBeenCalled();
 });
 
-test.each(['http://k.fr', '192.168.1.10:5000'])('%s en HTTP : pas de confirmation', async (text) => {
-  const url = text.startsWith('http') ? 'http://k.fr/' : 'http://192.168.1.10:5000/';
+test.each(['http://nas.local', '192.168.1.10:5000'])('%s sur le réseau local en HTTP : pas de confirmation', async (text) => {
+  const url = text.startsWith('http') ? 'http://nas.local/' : 'http://192.168.1.10:5000/';
   validate.mockResolvedValue({ ok: true, url });
   await submit(text);
   expect(onConnect).toHaveBeenCalledWith(url);
@@ -56,4 +57,19 @@ test('« Continuer quand même » demande aussi confirmation en HTTP', async () 
   await fireEvent.press(screen.getByText('Continuer quand même'));
   expect(Alert.alert).toHaveBeenCalled();
   expect(onConnect).not.toHaveBeenCalled();
+});
+
+test('la politique de confidentialité s’ouvre depuis l’écran du serveur', async () => {
+  const open = jest.spyOn(Linking, 'openURL').mockResolvedValue(undefined);
+  await render(<ServerScreen initialUrl="" onConnect={jest.fn()} />);
+  await fireEvent.press(screen.getByText('Politique de confidentialité'));
+  expect(open).toHaveBeenCalledWith(PRIVACY_URL);
+  expect(screen.getByText(/client non officiel/)).toBeTruthy();
+});
+
+test('pas de « Continuer quand même » vers un site qui n’est pas Kavita', async () => {
+  validate.mockResolvedValue({ ok: false, reason: 'notKavita', url: 'https://exemple.fr/' });
+  await submit('exemple.fr');
+  expect(screen.getByText(/ce n'est pas Kavita/)).toBeTruthy();
+  expect(screen.queryByText('Continuer quand même')).toBeNull();
 });

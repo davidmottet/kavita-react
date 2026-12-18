@@ -1,6 +1,8 @@
-# Kavita (coquille mobile)
+# Folikko: A Kavita Client
 
-Appli Expo (SDK 58, TypeScript) non officielle qui ouvre votre serveur [Kavita](https://www.kavitareader.com) dans une WebView plein écran, sur le modèle de [jellyfin-expo](https://github.com/jellyfin/jellyfin-expo).
+Folikko est un client mobile non officiel pour [Kavita](https://www.kavitareader.com), sans lien avec le projet Kavita. Le nom Kavita est utilisé avec l'accord de son mainteneur.
+
+Appli Expo (SDK 58, TypeScript) qui ouvre votre serveur Kavita dans une WebView plein écran, sur le modèle de [jellyfin-expo](https://github.com/jellyfin/jellyfin-expo).
 
 ## Développement
 
@@ -35,10 +37,15 @@ npx eas-cli@latest init
 npx eas-cli@latest build --profile preview --platform all
 ```
 
-Un build iOS sur appareil exige un compte Apple Developer payant. Avant le premier build, remplacez `com.kavitareact.app` dans `app.json` par un identifiant à vous : il devient définitif une fois publié.
+Un build iOS sur appareil exige un compte Apple Developer payant. L'identifiant de l'appli est `com.folikko.app` : il devient définitif au premier envoi sur l'App Store.
+
+La publication sur l'App Store est décrite pas à pas dans [store/APP_STORE.md](store/APP_STORE.md).
+
+Après un changement de nom ou d'identifiant dans `app.json`, régénérez le projet natif local avec `npx expo prebuild --clean`.
 
 ## Fonctionnement
 
+- **Langue** (`src/locales/`) : français sur un appareil réglé en français, anglais sinon. Les messages d'autorisation d'iOS sont dans `locales/`.
 - **Adresse** (`src/lib/validateServer.ts`) : sans schéma, HTTPS puis HTTP. Le serveur est reconnu par le titre de sa page, puis par `/api/settings/oidc` (Kavita 0.8.8+) ou `/api/admin/exists`. Les sous-chemins (`https://hote/kavita/`) sont gérés.
 - **Session** : conservée par la WebView (localStorage et cookies). L'appli ne stocke que l'adresse du serveur.
 - **Navigation** (`src/lib/navigation.ts`) : les autres domaines s'ouvrent dans le navigateur, sauf pendant une connexion OIDC ou derrière un proxy d'authentification.
@@ -54,4 +61,4 @@ Un build iOS sur appareil exige un compte Apple Developer payant. Avant le premi
 - Les certificats auto-signés sont refusés. Utilisez un certificat reconnu, ou HTTP si l'appareil ne quitte pas votre réseau.
 - En HTTP, rien ne prouve l'identité du serveur : sur un Wi-Fi inconnu, un tiers peut répondre à sa place et voler la session. Hors de chez vous, utilisez HTTPS.
 - Certains fournisseurs OIDC, dont Google, refusent les WebViews.
-- `NSAllowsArbitraryLoads` (HTTP vers n'importe quel hôte) devra être justifié auprès d'Apple pour une publication sur l'App Store.
+- `NSAllowsArbitraryLoads` (HTTP vers n'importe quel hôte) doit être justifié auprès d'Apple : le texte est prêt dans [store/APP_STORE.md](store/APP_STORE.md).

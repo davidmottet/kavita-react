@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "Kavita",
-    "slug": "kavita-react",
+    "name": "Folikko",
+    "slug": "folikko",
     "version": "1.0.0",
     "orientation": "default",
     "icon": "./assets/icon.png",
@@ -12,24 +12,59 @@
       "android"
     ],
     "ios": {
-      "bundleIdentifier": "com.kavitareact.app",
+      "bundleIdentifier": "com.folikko.app",
       "supportsTablet": true,
       "config": {
         "usesNonExemptEncryption": false
       },
       "infoPlist": {
-        "CFBundleDevelopmentRegion": "fr",
+        "CFBundleDevelopmentRegion": "en",
         "NSAppTransportSecurity": {
           "NSAllowsArbitraryLoads": true
         },
-        "NSLocalNetworkUsageDescription": "Permet de joindre votre serveur Kavita sur le réseau local.",
-        "NSCameraUsageDescription": "Permet de prendre une photo à envoyer à votre serveur Kavita.",
-        "NSMicrophoneUsageDescription": "Permet d'enregistrer le son d'une vidéo envoyée à votre serveur Kavita.",
-        "NSPhotoLibraryAddUsageDescription": "Permet d'enregistrer une image de Kavita dans vos photos."
+        "NSLocalNetworkUsageDescription": "Folikko connects to your Kavita server when it is on your local network.",
+        "NSCameraUsageDescription": "Folikko uses the camera when you take a photo to upload to your Kavita server, such as a cover image.",
+        "NSMicrophoneUsageDescription": "Folikko uses the microphone when you record a video to upload to your Kavita server.",
+        "NSPhotoLibraryAddUsageDescription": "Folikko saves an image from your Kavita server to your photo library when you ask it to.",
+        "CFBundleAllowMixedLocalizations": true
+      },
+      "privacyManifests": {
+        "NSPrivacyTracking": false,
+        "NSPrivacyTrackingDomains": [],
+        "NSPrivacyCollectedDataTypes": [],
+        "NSPrivacyAccessedAPITypes": [
+          {
+            "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+            "NSPrivacyAccessedAPITypeReasons": [
+              "CA92.1"
+            ]
+          },
+          {
+            "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+            "NSPrivacyAccessedAPITypeReasons": [
+              "C617.1",
+              "0A2A.1",
+              "3B52.1"
+            ]
+          },
+          {
+            "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategorySystemBootTime",
+            "NSPrivacyAccessedAPITypeReasons": [
+              "35F9.1"
+            ]
+          },
+          {
+            "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryDiskSpace",
+            "NSPrivacyAccessedAPITypeReasons": [
+              "E174.1",
+              "85F4.1"
+            ]
+          }
+        ]
       }
     },
     "android": {
-      "package": "com.kavitareact.app",
+      "package": "com.folikko.app",
       "adaptiveIcon": {
         "backgroundColor": "#10261d",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -57,7 +92,20 @@
             "usesCleartextTraffic": true
           }
         }
+      ],
+      [
+        "expo-localization",
+        {
+          "supportedLocales": [
+            "en",
+            "fr"
+          ]
+        }
       ]
-    ]
+    ],
+    "locales": {
+      "en": "./locales/en.json",
+      "fr": "./locales/fr.json"
+    }
   }
 }

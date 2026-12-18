@@ -16,13 +16,13 @@ export const PAGE_SCRIPT = `
 
   var viewport = document.querySelector('meta[name="viewport"]');
   var reader = new RegExp(${JSON.stringify(READER.source)});
-  window.kavitaShellRoute = function () {
+  window.folikkoRoute = function () {
     if (!viewport) return;
     var content = 'width=device-width, initial-scale=1';
     if (!reader.test(location.pathname)) content += ', maximum-scale=1';
     if (viewport.content !== content) viewport.content = content;
   };
-  window.kavitaShellRoute();
+  window.folikkoRoute();
 
   var style = document.createElement('style');
   style.textContent = 'input, select, textarea { font-size: max(16px, 1em) !important; }';
@@ -38,4 +38,4 @@ export const PAGE_SCRIPT = `
 true;`;
 
 /** À exécuter après chaque changement de route. */
-export const ROUTE_SCRIPT = 'window.kavitaShellRoute && window.kavitaShellRoute(); true;';
+export const ROUTE_SCRIPT = 'window.folikkoRoute && window.folikkoRoute(); true;';
