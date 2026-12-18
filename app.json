@@ -186,6 +186,12 @@
       "vi": "./locales/vi.json",
       "zh-Hans": "./locales/zh-Hans.json",
       "zh-Hant": "./locales/zh-Hant.json"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "001a84a5-4ebc-4eaf-a2ee-eb8e77966c6c"
+      }
+    },
+    "owner": "davidmottet"
   }
 }
