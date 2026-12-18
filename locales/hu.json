@@ -1,0 +1,7 @@
+{
+  "CFBundleDisplayName": "Folikko",
+  "NSLocalNetworkUsageDescription": "A Folikko csatlakozik az Ön Kavita-szerveréhez, ha az a helyi hálózatán található.",
+  "NSCameraUsageDescription": "A Folikko akkor használja a kamerát, amikor Ön fényképet készít, hogy feltöltse a Kavita-szerverére (például borítóképet).",
+  "NSMicrophoneUsageDescription": "A Folikko akkor használja a mikrofont, amikor Ön videót rögzít, hogy feltöltse a Kavita-szerverére.",
+  "NSPhotoLibraryAddUsageDescription": "A Folikko az Ön kérésére a Kavita-szerveréről származó képet ment a fotókönyvtárába."
+}

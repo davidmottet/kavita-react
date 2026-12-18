@@ -1,0 +1,61 @@
+{
+  "strings": {
+    "server": {
+      "title": "Máy chủ Kavita của bạn",
+      "intro": "Nhập địa chỉ bạn dùng trong trình duyệt.",
+      "label": "Địa chỉ máy chủ",
+      "placeholder": "kavita.example.com",
+      "submit": "Kết nối",
+      "checking": "Đang kiểm tra…",
+      "invalid": "Địa chỉ không hợp lệ. Ví dụ: https://kavita.example.com hoặc 192.168.1.10:5000",
+      "saveFailed": "Không thể lưu địa chỉ. Hãy thử lại.",
+      "continueAnyway": "Vẫn tiếp tục",
+      "insecureTitle": "Kết nối không được mã hóa",
+      "cancel": "Hủy",
+      "disclaimer": "Folikko là ứng dụng khách không chính thức, không liên quan đến dự án Kavita.",
+      "privacy": "Chính sách quyền riêng tư",
+      "insecureBody": "{host} phản hồi qua HTTP. Mật khẩu của bạn sẽ được truyền qua Internet mà không được mã hóa."
+    },
+    "web": {
+      "changeServer": "Đổi máy chủ",
+      "retry": "Thử lại",
+      "reload": "Tải lại",
+      "offlineBanner": "Ngoại tuyến",
+      "loading": "Đang kết nối với máy chủ",
+      "linkFailed": "Không thể mở liên kết này."
+    }
+  },
+  "probe": {
+    "timeout": "Máy chủ không phản hồi. Hãy kiểm tra cổng, Wi-Fi hoặc VPN của bạn.",
+    "unreachable": "Không thể kết nối với máy chủ. Hãy kiểm tra địa chỉ, chứng chỉ HTTPS và quyền truy cập mạng cục bộ, rồi thử lại.",
+    "protected": "Máy chủ này yêu cầu đăng nhập. Nếu máy chủ dùng trang web để đăng nhập, hãy tiếp tục để đăng nhập tại đó. Hộp thoại nhập mật khẩu HTTP (Basic) không được hỗ trợ.",
+    "httpError": "Máy chủ trả về lỗi",
+    "notKavita": "Có máy chủ phản hồi nhưng đó không phải là Kavita. Hãy kiểm tra cổng và đường dẫn."
+  },
+  "loadError": {
+    "offline": {
+      "title": "Bạn đang ngoại tuyến",
+      "body": "Trang sẽ tải lại ngay khi có mạng trở lại."
+    },
+    "timeout": {
+      "title": "Máy chủ không phản hồi",
+      "body": "Nếu Kavita nằm trong mạng cục bộ của bạn, hãy kiểm tra Wi-Fi hoặc VPN."
+    },
+    "unreachable": {
+      "title": "Không thể kết nối với máy chủ",
+      "body": "Hãy kiểm tra xem Kavita có đang chạy và có thể truy cập được từ mạng này không."
+    },
+    "certificate": {
+      "title": "Chứng chỉ HTTPS bị từ chối",
+      "body": "Thiết bị này không tin cậy chứng chỉ của máy chủ. Chứng chỉ tự ký không được chấp nhận."
+    },
+    "server": {
+      "title": "Máy chủ đang gặp sự cố",
+      "body": "Kavita hoặc proxy của Kavita hiện không thể phản hồi."
+    },
+    "crashed": {
+      "title": "Trang liên tục gặp sự cố",
+      "body": "Có thể trang đang thiếu bộ nhớ. Hãy thử lại để mở lại trang."
+    }
+  }
+}

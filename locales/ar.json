@@ -1,0 +1,7 @@
+{
+  "CFBundleDisplayName": "Folikko",
+  "NSLocalNetworkUsageDescription": "يتصل Folikko بخادم Kavita الخاص بك عندما يكون على شبكتك المحلية.",
+  "NSCameraUsageDescription": "يستخدم Folikko الكاميرا عندما تلتقط صورة لرفعها إلى خادم Kavita الخاص بك، مثل صورة غلاف.",
+  "NSMicrophoneUsageDescription": "يستخدم Folikko الميكروفون عندما تسجّل فيديو لرفعه إلى خادم Kavita الخاص بك.",
+  "NSPhotoLibraryAddUsageDescription": "يحفظ Folikko صورة من خادم Kavita الخاص بك في مكتبة الصور عندما تطلب ذلك."
+}

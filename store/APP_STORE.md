@@ -173,7 +173,7 @@ NATIVE FEATURES
 - The screen stays awake only while a book is open in the reader.
 - Links to other sites open in Safari. The web view shows the user's own server. The only exception is that server's single sign-on or authentication proxy page during login.
 - Session kept between launches, safe-area and keyboard handling, zoom handling in the readers.
-- English and French interface.
+- Interface available in the 42 languages Kavita offers.
 
 THIRD-PARTY NAME (4.1, 5.2.1)
 "Kavita" appears in the app name with the permission of Kavita's maintainer. The written permission is attached. The icon is original artwork and does not use the Kavita logo. The app is described everywhere as an unofficial client.
@@ -234,7 +234,7 @@ L'offre gratuite d'EAS comprend 15 builds iOS par mois.
 ## 8. Déjà prêt dans le projet
 
 - Nom affiché sous l'icône : « Folikko ». Identifiant iOS et Android : `com.folikko.app`.
-- Interface et messages d'autorisation en anglais et en français, selon la langue de l'appareil.
+- Interface et messages d'autorisation dans les 42 langues que propose Kavita, selon la langue de l'appareil.
 - Manifeste de confidentialité déclaré dans `app.json` (aucune donnée collectée, aucun pistage, quatre API à motif obligatoire).
 - Lien vers la politique de confidentialité et mention « client non officiel » sur l'écran de saisie du serveur.
 - `PRIVACY.md` et `SUPPORT.md` rédigés à la racine du projet, à publier sur GitHub (point 1, ligne 6).

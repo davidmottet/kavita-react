@@ -1,0 +1,7 @@
+{
+  "CFBundleDisplayName": "Folikko",
+  "NSLocalNetworkUsageDescription": "O Folikko liga-se ao seu servidor Kavita quando este está na sua rede local.",
+  "NSCameraUsageDescription": "O Folikko utiliza a câmara quando tira uma fotografia para enviar para o seu servidor Kavita, por exemplo, uma capa.",
+  "NSMicrophoneUsageDescription": "O Folikko utiliza o microfone quando grava um vídeo para enviar para o seu servidor Kavita.",
+  "NSPhotoLibraryAddUsageDescription": "O Folikko guarda uma imagem do seu servidor Kavita na fototeca quando o solicita."
+}

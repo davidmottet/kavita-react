@@ -1,0 +1,7 @@
+{
+  "CFBundleDisplayName": "Folikko",
+  "NSLocalNetworkUsageDescription": "Folikko kết nối với máy chủ Kavita của bạn khi máy chủ nằm trong mạng cục bộ.",
+  "NSCameraUsageDescription": "Folikko sử dụng camera khi bạn chụp ảnh để tải lên máy chủ Kavita, chẳng hạn như ảnh bìa.",
+  "NSMicrophoneUsageDescription": "Folikko sử dụng micrô khi bạn quay video để tải lên máy chủ Kavita.",
+  "NSPhotoLibraryAddUsageDescription": "Folikko lưu hình ảnh từ máy chủ Kavita vào thư viện ảnh của bạn khi bạn yêu cầu."
+}

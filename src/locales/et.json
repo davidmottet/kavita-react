@@ -1,0 +1,61 @@
+{
+  "strings": {
+    "server": {
+      "title": "Sinu Kavita server",
+      "intro": "Sisesta aadress, mida kasutad brauseris.",
+      "label": "Serveri aadress",
+      "placeholder": "kavita.example.com",
+      "submit": "Ühenda",
+      "checking": "Kontrollimine…",
+      "invalid": "Vigane aadress. Näide: https://kavita.example.com või 192.168.1.10:5000",
+      "saveFailed": "Aadressi ei õnnestunud salvestada. Proovi uuesti.",
+      "continueAnyway": "Jätka siiski",
+      "insecureTitle": "Krüptimata ühendus",
+      "cancel": "Tühista",
+      "disclaimer": "Folikko on mitteametlik klient ega ole Kavita projektiga seotud.",
+      "privacy": "Privaatsuspoliitika",
+      "insecureBody": "{host} vastab HTTP kaudu. Sinu parool liigub üle interneti krüptimata."
+    },
+    "web": {
+      "changeServer": "Vaheta serverit",
+      "retry": "Proovi uuesti",
+      "reload": "Laadi uuesti",
+      "offlineBanner": "Võrguühendus puudub",
+      "loading": "Serveriga ühendamine",
+      "linkFailed": "Seda linki ei õnnestunud avada."
+    }
+  },
+  "probe": {
+    "timeout": "Server ei vasta. Kontrolli porti, Wi-Fi-ühendust või VPN-i.",
+    "unreachable": "Server pole kättesaadav. Kontrolli aadressi, HTTPS-sertifikaati ja kohtvõrgu kasutamise luba ning proovi siis uuesti.",
+    "protected": "See server on sisselogimise taga. Kui see käib veebilehe kaudu, jätka ja logi seal sisse. HTTP (Basic) parooliakent ei toetata.",
+    "httpError": "Server vastas veaga",
+    "notKavita": "Server vastab, kuid see ei ole Kavita. Kontrolli porti ja teed."
+  },
+  "loadError": {
+    "offline": {
+      "title": "Võrguühendus puudub",
+      "body": "Leht laaditakse uuesti kohe, kui võrguühendus taastub."
+    },
+    "timeout": {
+      "title": "Server ei vasta",
+      "body": "Kui Kavita asub sinu kohtvõrgus, kontrolli Wi-Fi-ühendust või VPN-i."
+    },
+    "unreachable": {
+      "title": "Server pole kättesaadav",
+      "body": "Kontrolli, kas Kavita töötab ja on sellest võrgust kättesaadav."
+    },
+    "certificate": {
+      "title": "HTTPS-sertifikaat lükati tagasi",
+      "body": "See seade ei usalda serveri sertifikaati. Iseallkirjastatud sertifikaate ei aktsepteerita."
+    },
+    "server": {
+      "title": "Serveris on probleem",
+      "body": "Kavita või selle puhverserver ei saa praegu vastata."
+    },
+    "crashed": {
+      "title": "Leht jookseb pidevalt kokku",
+      "body": "Võimalik, et mälu saab otsa. Lehe uuesti avamiseks proovi uuesti."
+    }
+  }
+}

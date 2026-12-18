@@ -1,0 +1,7 @@
+{
+  "CFBundleDisplayName": "Folikko",
+  "NSLocalNetworkUsageDescription": "Folikko menyambung ke pelayan Kavita anda apabila pelayan berada dalam rangkaian setempat anda.",
+  "NSCameraUsageDescription": "Folikko menggunakan kamera apabila anda mengambil foto untuk dimuat naik ke pelayan Kavita anda, seperti imej kulit buku.",
+  "NSMicrophoneUsageDescription": "Folikko menggunakan mikrofon apabila anda merakam video untuk dimuat naik ke pelayan Kavita anda.",
+  "NSPhotoLibraryAddUsageDescription": "Folikko menyimpan imej daripada pelayan Kavita anda ke pustaka foto anda apabila anda memintanya."
+}

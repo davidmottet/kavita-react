@@ -1,0 +1,7 @@
+{
+  "CFBundleDisplayName": "Folikko",
+  "NSLocalNetworkUsageDescription": "உங்கள் Kavita சர்வர் உங்கள் உள்ளூர் நெட்வொர்க்கில் இருக்கும்போது Folikko அதனுடன் இணைகிறது.",
+  "NSCameraUsageDescription": "உங்கள் Kavita சர்வரில் பதிவேற்ற, அட்டைப் படம் போன்ற புகைப்படத்தை நீங்கள் எடுக்கும்போது Folikko கேமராவைப் பயன்படுத்துகிறது.",
+  "NSMicrophoneUsageDescription": "உங்கள் Kavita சர்வரில் பதிவேற்ற வீடியோவைப் பதிவுசெய்யும்போது Folikko மைக்ரோஃபோனைப் பயன்படுத்துகிறது.",
+  "NSPhotoLibraryAddUsageDescription": "நீங்கள் கேட்கும்போது, Folikko உங்கள் Kavita சர்வரிலிருந்து ஒரு படத்தை உங்கள் புகைப்பட நூலகத்தில் சேமிக்கிறது."
+}

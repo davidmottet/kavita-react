@@ -1,0 +1,61 @@
+{
+  "strings": {
+    "server": {
+      "title": "Pelayan Kavita anda",
+      "intro": "Masukkan alamat yang anda gunakan dalam pelayar.",
+      "label": "Alamat pelayan",
+      "placeholder": "kavita.example.com",
+      "submit": "Sambung",
+      "checking": "Menyemak…",
+      "invalid": "Alamat tidak sah. Contoh: https://kavita.example.com atau 192.168.1.10:5000",
+      "saveFailed": "Alamat tidak dapat disimpan. Cuba lagi.",
+      "continueAnyway": "Teruskan juga",
+      "insecureTitle": "Sambungan tidak disulitkan",
+      "cancel": "Batal",
+      "disclaimer": "Folikko ialah klien tidak rasmi dan tiada kaitan dengan projek Kavita.",
+      "privacy": "Dasar privasi",
+      "insecureBody": "{host} menjawab melalui HTTP. Kata laluan anda akan dihantar melalui Internet tanpa penyulitan."
+    },
+    "web": {
+      "changeServer": "Tukar pelayan",
+      "retry": "Cuba lagi",
+      "reload": "Muat semula",
+      "offlineBanner": "Luar talian",
+      "loading": "Menyambung ke pelayan",
+      "linkFailed": "Pautan ini tidak dapat dibuka."
+    }
+  },
+  "probe": {
+    "timeout": "Pelayan tidak memberi respons. Semak port, Wi-Fi atau VPN anda.",
+    "unreachable": "Pelayan tidak dapat dicapai. Semak alamat, sijil HTTPS dan kebenaran rangkaian setempat, kemudian cuba lagi.",
+    "protected": "Pelayan ini dilindungi oleh daftar masuk. Jika ia menggunakan halaman web, teruskan untuk mendaftar masuk di sana. Gesaan kata laluan HTTP (Basic) tidak disokong.",
+    "httpError": "Pelayan menjawab dengan ralat",
+    "notKavita": "Ada pelayan yang menjawab, tetapi ia bukan Kavita. Semak port dan laluan."
+  },
+  "loadError": {
+    "offline": {
+      "title": "Anda di luar talian",
+      "body": "Halaman akan dimuat semula sebaik sahaja rangkaian pulih."
+    },
+    "timeout": {
+      "title": "Pelayan tidak memberi respons",
+      "body": "Jika Kavita berada dalam rangkaian setempat anda, semak Wi-Fi atau VPN anda."
+    },
+    "unreachable": {
+      "title": "Pelayan tidak dapat dicapai",
+      "body": "Pastikan Kavita sedang berjalan dan boleh dicapai daripada rangkaian ini."
+    },
+    "certificate": {
+      "title": "Sijil HTTPS ditolak",
+      "body": "Peranti ini tidak mempercayai sijil pelayan. Sijil yang ditandatangani sendiri tidak diterima."
+    },
+    "server": {
+      "title": "Pelayan menghadapi masalah",
+      "body": "Kavita atau proksinya tidak dapat menjawab buat masa ini."
+    },
+    "crashed": {
+      "title": "Halaman berulang kali ranap",
+      "body": "Memori mungkin tidak mencukupi. Cuba lagi untuk membukanya semula."
+    }
+  }
+}

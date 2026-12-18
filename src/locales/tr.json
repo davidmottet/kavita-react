@@ -1,0 +1,61 @@
+{
+  "strings": {
+    "server": {
+      "title": "Kavita sunucunuz",
+      "intro": "Tarayıcınızda kullandığınız adresi girin.",
+      "label": "Sunucu adresi",
+      "placeholder": "kavita.example.com",
+      "submit": "Bağlan",
+      "checking": "Denetleniyor…",
+      "invalid": "Geçersiz adres. Örnek: https://kavita.example.com veya 192.168.1.10:5000",
+      "saveFailed": "Adres kaydedilemedi. Yeniden deneyin.",
+      "continueAnyway": "Yine de sürdür",
+      "insecureTitle": "Şifrelenmemiş bağlantı",
+      "cancel": "Vazgeç",
+      "disclaimer": "Folikko resmi olmayan bir istemcidir ve Kavita projesiyle bağlantılı değildir.",
+      "privacy": "Gizlilik politikası",
+      "insecureBody": "{host} HTTP üzerinden yanıt veriyor. Parolanız internet üzerinden şifrelenmeden iletilecek."
+    },
+    "web": {
+      "changeServer": "Sunucuyu değiştir",
+      "retry": "Yeniden dene",
+      "reload": "Yeniden yükle",
+      "offlineBanner": "Çevrimdışı",
+      "loading": "Sunucuya bağlanılıyor",
+      "linkFailed": "Bu bağlantı açılamadı."
+    }
+  },
+  "probe": {
+    "timeout": "Sunucu yanıt vermiyor. Portu, Wi-Fi bağlantınızı veya VPN'inizi kontrol edin.",
+    "unreachable": "Sunucuya ulaşılamıyor. Adresi, HTTPS sertifikasını ve yerel ağ iznini kontrol edip yeniden deneyin.",
+    "protected": "Bu sunucu bir oturum açma adımıyla korunuyor. Oturum açma bir web sayfası üzerinden yapılıyorsa orada giriş yapmak için devam edin. HTTP (Basic) parola istemi desteklenmiyor.",
+    "httpError": "Sunucu bir hatayla yanıt verdi",
+    "notKavita": "Bir sunucu yanıt veriyor ama bu Kavita değil. Portu ve yolu kontrol edin."
+  },
+  "loadError": {
+    "offline": {
+      "title": "Çevrimdışısınız",
+      "body": "Ağ bağlantısı geri gelir gelmez sayfa yeniden yüklenecek."
+    },
+    "timeout": {
+      "title": "Sunucu yanıt vermiyor",
+      "body": "Kavita yerel ağınızdaysa Wi-Fi bağlantınızı veya VPN'inizi kontrol edin."
+    },
+    "unreachable": {
+      "title": "Sunucuya ulaşılamıyor",
+      "body": "Kavita'nın çalıştığından ve bu ağdan erişilebilir olduğundan emin olun."
+    },
+    "certificate": {
+      "title": "HTTPS sertifikası reddedildi",
+      "body": "Bu aygıt sunucu sertifikasına güvenmiyor. Kendinden imzalı sertifikalar kabul edilmez."
+    },
+    "server": {
+      "title": "Sunucuda bir sorun var",
+      "body": "Kavita veya proxy'si şu anda yanıt veremiyor."
+    },
+    "crashed": {
+      "title": "Sayfa sürekli çöküyor",
+      "body": "Bellek yetersiz kalıyor olabilir. Sayfayı yeniden açmak için tekrar deneyin."
+    }
+  }
+}

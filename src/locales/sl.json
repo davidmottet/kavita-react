@@ -1,0 +1,61 @@
+{
+  "strings": {
+    "server": {
+      "title": "Vaš strežnik Kavita",
+      "intro": "Vnesite naslov, ki ga uporabljate v brskalniku.",
+      "label": "Naslov strežnika",
+      "placeholder": "kavita.example.com",
+      "submit": "Poveži",
+      "checking": "Preverjanje …",
+      "invalid": "Neveljaven naslov. Primer: https://kavita.example.com ali 192.168.1.10:5000",
+      "saveFailed": "Naslova ni bilo mogoče shraniti. Poskusite znova.",
+      "continueAnyway": "Vseeno nadaljuj",
+      "insecureTitle": "Nešifrirana povezava",
+      "cancel": "Prekliči",
+      "disclaimer": "Folikko je neuradni odjemalec in ni povezan s projektom Kavita.",
+      "privacy": "Pravilnik o zasebnosti",
+      "insecureBody": "{host} odgovarja prek HTTP. Vaše geslo bo po internetu potovalo nešifrirano."
+    },
+    "web": {
+      "changeServer": "Zamenjaj strežnik",
+      "retry": "Poskusi znova",
+      "reload": "Znova naloži",
+      "offlineBanner": "Brez povezave",
+      "loading": "Povezovanje s strežnikom",
+      "linkFailed": "Te povezave ni bilo mogoče odpreti."
+    }
+  },
+  "probe": {
+    "timeout": "Strežnik se ne odziva. Preverite vrata, Wi-Fi ali VPN.",
+    "unreachable": "Strežnik ni dosegljiv. Preverite naslov, potrdilo HTTPS in dovoljenje za dostop do lokalnega omrežja ter poskusite znova.",
+    "protected": "Ta strežnik je zaščiten s prijavo. Če prijava poteka prek spletne strani, nadaljujte in se prijavite tam. Poziv za geslo HTTP (Basic) ni podprt.",
+    "httpError": "Strežnik je vrnil napako",
+    "notKavita": "Strežnik odgovarja, vendar to ni Kavita. Preverite vrata in pot."
+  },
+  "loadError": {
+    "offline": {
+      "title": "Nimate povezave",
+      "body": "Stran se bo znova naložila, takoj ko bo omrežje spet na voljo."
+    },
+    "timeout": {
+      "title": "Strežnik se ne odziva",
+      "body": "Če je Kavita v vašem lokalnem omrežju, preverite Wi-Fi ali VPN."
+    },
+    "unreachable": {
+      "title": "Strežnik ni dosegljiv",
+      "body": "Preverite, ali Kavita deluje in je dosegljiva iz tega omrežja."
+    },
+    "certificate": {
+      "title": "Potrdilo HTTPS je zavrnjeno",
+      "body": "Ta naprava ne zaupa potrdilu strežnika. Samopodpisana potrdila niso sprejeta."
+    },
+    "server": {
+      "title": "Težava s strežnikom",
+      "body": "Kavita ali njen posredniški strežnik trenutno ne more odgovoriti."
+    },
+    "crashed": {
+      "title": "Stran se nenehno sesuva",
+      "body": "Morda ji zmanjkuje pomnilnika. Poskusite jo znova odpreti."
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "strings": {
+    "server": {
+      "title": "Kavita-palvelimesi",
+      "intro": "Anna osoite, jota käytät selaimessa.",
+      "label": "Palvelimen osoite",
+      "placeholder": "kavita.example.com",
+      "submit": "Yhdistä",
+      "checking": "Tarkistetaan…",
+      "invalid": "Virheellinen osoite. Esimerkki: https://kavita.example.com tai 192.168.1.10:5000",
+      "saveFailed": "Osoitetta ei voitu tallentaa. Yritä uudelleen.",
+      "continueAnyway": "Jatka silti",
+      "insecureTitle": "Salaamaton yhteys",
+      "cancel": "Kumoa",
+      "disclaimer": "Folikko on epävirallinen asiakassovellus, eikä se liity Kavita-projektiin.",
+      "privacy": "Tietosuojakäytäntö",
+      "insecureBody": "{host} vastaa HTTP-yhteydellä. Salasanasi kulkee salaamattomana internetin yli."
+    },
+    "web": {
+      "changeServer": "Vaihda palvelinta",
+      "retry": "Yritä uudelleen",
+      "reload": "Lataa uudelleen",
+      "offlineBanner": "Ei verkkoyhteyttä",
+      "loading": "Yhdistetään palvelimeen",
+      "linkFailed": "Linkkiä ei voitu avata."
+    }
+  },
+  "probe": {
+    "timeout": "Palvelin ei vastaa. Tarkista portti, Wi-Fi tai VPN.",
+    "unreachable": "Palvelimeen ei saada yhteyttä. Tarkista osoite, HTTPS-varmenne ja lähiverkon käyttölupa ja yritä sitten uudelleen.",
+    "protected": "Tämä palvelin on kirjautumisen takana. Jos kirjautuminen tapahtuu verkkosivulla, jatka ja kirjaudu siellä. HTTP-salasanakehotetta (Basic) ei tueta.",
+    "httpError": "Palvelin vastasi virheellä",
+    "notKavita": "Palvelin vastaa, mutta se ei ole Kavita. Tarkista portti ja polku."
+  },
+  "loadError": {
+    "offline": {
+      "title": "Olet offline-tilassa",
+      "body": "Sivu ladataan uudelleen heti, kun verkkoyhteys palaa."
+    },
+    "timeout": {
+      "title": "Palvelin ei vastaa",
+      "body": "Jos Kavita on lähiverkossasi, tarkista Wi-Fi tai VPN."
+    },
+    "unreachable": {
+      "title": "Palvelimeen ei saada yhteyttä",
+      "body": "Tarkista, että Kavita on käynnissä ja tavoitettavissa tästä verkosta."
+    },
+    "certificate": {
+      "title": "HTTPS-varmenne hylättiin",
+      "body": "Tämä laite ei luota palvelimen varmenteeseen. Itse allekirjoitettuja varmenteita ei hyväksytä."
+    },
+    "server": {
+      "title": "Palvelimessa on ongelma",
+      "body": "Kavita tai sen välityspalvelin ei pysty vastaamaan juuri nyt."
+    },
+    "crashed": {
+      "title": "Sivu kaatuu toistuvasti",
+      "body": "Muisti saattaa olla loppumassa. Yritä uudelleen, niin sivu avataan uudestaan."
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "CFBundleDisplayName": "Folikko",
+  "NSLocalNetworkUsageDescription": "Folikko ühendub sinu Kavita serveriga, kui see asub sinu kohtvõrgus.",
+  "NSCameraUsageDescription": "Folikko kasutab kaamerat, kui teed foto, et see oma Kavita serverisse üles laadida, näiteks kaanepildi.",
+  "NSMicrophoneUsageDescription": "Folikko kasutab mikrofoni, kui salvestad video, et see oma Kavita serverisse üles laadida.",
+  "NSPhotoLibraryAddUsageDescription": "Folikko salvestab sinu soovil pildi Kavita serverist sinu fototeeki."
+}

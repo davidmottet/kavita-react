@@ -45,7 +45,7 @@ Après un changement de nom ou d'identifiant dans `app.json`, régénérez le pr
 
 ## Fonctionnement
 
-- **Langue** (`src/locales/`) : français sur un appareil réglé en français, anglais sinon. Les messages d'autorisation d'iOS sont dans `locales/`.
+- **Langue** (`src/locales/`) : les 42 langues que propose Kavita. L'appli prend la première langue de l'appareil qu'elle connaît, l'anglais sinon. Les messages d'autorisation d'iOS sont dans `locales/`. Pour ajouter une langue : un fichier dans chacun des deux dossiers, une ligne dans `src/locales/index.ts`, et son étiquette dans `locales` et `supportedLocales` de `app.json`.
 - **Adresse** (`src/lib/validateServer.ts`) : sans schéma, HTTPS puis HTTP. Le serveur est reconnu par le titre de sa page, puis par `/api/settings/oidc` (Kavita 0.8.8+) ou `/api/admin/exists`. Les sous-chemins (`https://hote/kavita/`) sont gérés.
 - **Session** : conservée par la WebView (localStorage et cookies). L'appli ne stocke que l'adresse du serveur.
 - **Navigation** (`src/lib/navigation.ts`) : les autres domaines s'ouvrent dans le navigateur, sauf pendant une connexion OIDC ou derrière un proxy d'authentification.

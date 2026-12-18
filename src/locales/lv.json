@@ -1,0 +1,61 @@
+{
+  "strings": {
+    "server": {
+      "title": "Jūsu Kavita serveris",
+      "intro": "Ievadiet adresi, ko izmantojat pārlūkprogrammā.",
+      "label": "Servera adrese",
+      "placeholder": "kavita.example.com",
+      "submit": "Pieslēgties",
+      "checking": "Pārbauda…",
+      "invalid": "Nederīga adrese. Piemērs: https://kavita.example.com vai 192.168.1.10:5000",
+      "saveFailed": "Adresi neizdevās saglabāt. Mēģiniet vēlreiz.",
+      "continueAnyway": "Tomēr turpināt",
+      "insecureTitle": "Nešifrēts savienojums",
+      "cancel": "Atcelt",
+      "disclaimer": "Folikko ir neoficiāls klients, kas nav saistīts ar Kavita projektu.",
+      "privacy": "Privātuma politika",
+      "insecureBody": "{host} atbild, izmantojot HTTP. Jūsu parole internetā tiks pārsūtīta nešifrēta."
+    },
+    "web": {
+      "changeServer": "Mainīt serveri",
+      "retry": "Mēģināt vēlreiz",
+      "reload": "Pārlādēt",
+      "offlineBanner": "Bezsaistē",
+      "loading": "Notiek savienošana ar serveri",
+      "linkFailed": "Šo saiti neizdevās atvērt."
+    }
+  },
+  "probe": {
+    "timeout": "Serveris neatbild. Pārbaudiet portu, Wi-Fi vai VPN.",
+    "unreachable": "Serveris nav sasniedzams. Pārbaudiet adresi, HTTPS sertifikātu un lokālā tīkla atļauju, tad mēģiniet vēlreiz.",
+    "protected": "Šo serveri aizsargā pierakstīšanās. Ja tā notiek tīmekļa lapā, turpiniet, lai tur pierakstītos. HTTP (Basic) paroles uzvedne netiek atbalstīta.",
+    "httpError": "Serveris atbildēja ar kļūdu",
+    "notKavita": "Serveris atbild, taču tas nav Kavita. Pārbaudiet portu un ceļu."
+  },
+  "loadError": {
+    "offline": {
+      "title": "Jūs esat bezsaistē",
+      "body": "Lapa tiks pārlādēta, tiklīdz tīkls atkal būs pieejams."
+    },
+    "timeout": {
+      "title": "Serveris neatbild",
+      "body": "Ja Kavita atrodas jūsu lokālajā tīklā, pārbaudiet Wi-Fi vai VPN."
+    },
+    "unreachable": {
+      "title": "Serveris nav sasniedzams",
+      "body": "Pārbaudiet, vai Kavita darbojas un ir sasniedzama no šī tīkla."
+    },
+    "certificate": {
+      "title": "HTTPS sertifikāts noraidīts",
+      "body": "Šī ierīce neuzticas servera sertifikātam. Pašparakstīti sertifikāti netiek pieņemti."
+    },
+    "server": {
+      "title": "Serverim radusies problēma",
+      "body": "Kavita vai tās starpniekserveris pašlaik nevar atbildēt."
+    },
+    "crashed": {
+      "title": "Lapa atkārtoti avarē",
+      "body": "Iespējams, tai trūkst atmiņas. Mēģiniet vēlreiz, lai to atvērtu no jauna."
+    }
+  }
+}

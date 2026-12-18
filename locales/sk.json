@@ -1,0 +1,7 @@
+{
+  "CFBundleDisplayName": "Folikko",
+  "NSLocalNetworkUsageDescription": "Folikko sa pripája k vášmu serveru Kavita, keď sa nachádza vo vašej lokálnej sieti.",
+  "NSCameraUsageDescription": "Folikko používa kameru, keď robíte fotku, ktorú chcete nahrať na svoj server Kavita, napríklad obálku.",
+  "NSMicrophoneUsageDescription": "Folikko používa mikrofón, keď nahrávate video, ktoré chcete nahrať na svoj server Kavita.",
+  "NSPhotoLibraryAddUsageDescription": "Folikko na vašu žiadosť uloží obrázok z vášho servera Kavita do knižnice fotiek."
+}

@@ -1,0 +1,7 @@
+{
+  "CFBundleDisplayName": "Folikko",
+  "NSLocalNetworkUsageDescription": "Folikko verbindet sich mit Ihrem Kavita-Server, wenn er sich in Ihrem lokalen Netzwerk befindet.",
+  "NSCameraUsageDescription": "Folikko verwendet die Kamera, wenn Sie ein Foto aufnehmen, um es auf Ihren Kavita-Server hochzuladen, zum Beispiel ein Titelbild.",
+  "NSMicrophoneUsageDescription": "Folikko verwendet das Mikrofon, wenn Sie ein Video aufnehmen, um es auf Ihren Kavita-Server hochzuladen.",
+  "NSPhotoLibraryAddUsageDescription": "Folikko sichert auf Ihren Wunsch ein Bild von Ihrem Kavita-Server in Ihrer Fotomediathek."
+}

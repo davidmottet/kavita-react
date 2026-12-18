@@ -1,0 +1,7 @@
+{
+  "CFBundleDisplayName": "Folikko",
+  "NSLocalNetworkUsageDescription": "మీ Kavita సర్వర్ మీ లోకల్ నెట్‌వర్క్‌లో ఉన్నప్పుడు Folikko దానికి కనెక్ట్ అవుతుంది.",
+  "NSCameraUsageDescription": "మీ Kavita సర్వర్‌కు అప్‌లోడ్ చేయడానికి కవర్ చిత్రం వంటి ఫోటోను మీరు తీసినప్పుడు Folikko కెమెరాను ఉపయోగిస్తుంది.",
+  "NSMicrophoneUsageDescription": "మీ Kavita సర్వర్‌కు అప్‌లోడ్ చేయడానికి మీరు వీడియోను రికార్డ్ చేసినప్పుడు Folikko మైక్రోఫోన్‌ను ఉపయోగిస్తుంది.",
+  "NSPhotoLibraryAddUsageDescription": "మీరు కోరినప్పుడు Folikko మీ Kavita సర్వర్ నుండి ఒక చిత్రాన్ని మీ ఫోటో లైబ్రరీలో సేవ్ చేస్తుంది."
+}

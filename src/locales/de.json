@@ -1,0 +1,61 @@
+{
+  "strings": {
+    "server": {
+      "title": "Ihr Kavita-Server",
+      "intro": "Geben Sie die Adresse ein, die Sie in Ihrem Browser verwenden.",
+      "label": "Serveradresse",
+      "placeholder": "kavita.example.com",
+      "submit": "Verbinden",
+      "checking": "Wird überprüft …",
+      "invalid": "Ungültige Adresse. Beispiel: https://kavita.example.com oder 192.168.1.10:5000",
+      "saveFailed": "Die Adresse konnte nicht gespeichert werden. Versuchen Sie es erneut.",
+      "continueAnyway": "Trotzdem fortfahren",
+      "insecureTitle": "Unverschlüsselte Verbindung",
+      "cancel": "Abbrechen",
+      "disclaimer": "Folikko ist ein inoffizieller Client und steht in keiner Verbindung zum Kavita-Projekt.",
+      "privacy": "Datenschutzerklärung",
+      "insecureBody": "{host} antwortet über HTTP. Ihr Passwort wird unverschlüsselt über das Internet übertragen."
+    },
+    "web": {
+      "changeServer": "Server wechseln",
+      "retry": "Erneut versuchen",
+      "reload": "Neu laden",
+      "offlineBanner": "Offline",
+      "loading": "Verbindung zum Server wird hergestellt",
+      "linkFailed": "Dieser Link konnte nicht geöffnet werden."
+    }
+  },
+  "probe": {
+    "timeout": "Der Server antwortet nicht. Überprüfen Sie den Port, Ihr WLAN oder Ihr VPN.",
+    "unreachable": "Server nicht erreichbar. Überprüfen Sie die Adresse, das HTTPS-Zertifikat und die Berechtigung für das lokale Netzwerk und versuchen Sie es dann erneut.",
+    "protected": "Dieser Server ist durch eine Anmeldung geschützt. Wenn sie über eine Webseite erfolgt, fahren Sie fort, um sich dort anzumelden. Die HTTP-Passwortabfrage (Basic) wird nicht unterstützt.",
+    "httpError": "Der Server hat mit einem Fehler geantwortet",
+    "notKavita": "Ein Server antwortet, aber es ist nicht Kavita. Überprüfen Sie den Port und den Pfad."
+  },
+  "loadError": {
+    "offline": {
+      "title": "Sie sind offline",
+      "body": "Die Seite wird neu geladen, sobald das Netzwerk wieder verfügbar ist."
+    },
+    "timeout": {
+      "title": "Der Server antwortet nicht",
+      "body": "Wenn sich Kavita in Ihrem lokalen Netzwerk befindet, überprüfen Sie Ihr WLAN oder Ihr VPN."
+    },
+    "unreachable": {
+      "title": "Server nicht erreichbar",
+      "body": "Überprüfen Sie, ob Kavita läuft und von diesem Netzwerk aus erreichbar ist."
+    },
+    "certificate": {
+      "title": "HTTPS-Zertifikat abgelehnt",
+      "body": "Dieses Gerät vertraut dem Serverzertifikat nicht. Selbstsignierte Zertifikate werden nicht akzeptiert."
+    },
+    "server": {
+      "title": "Der Server hat ein Problem",
+      "body": "Kavita oder der vorgeschaltete Proxy kann derzeit nicht antworten."
+    },
+    "crashed": {
+      "title": "Die Seite stürzt immer wieder ab",
+      "body": "Möglicherweise reicht der Speicher nicht aus. Versuchen Sie es erneut, um sie wieder zu öffnen."
+    }
+  }
+}

@@ -16,7 +16,7 @@ function confirmInsecure(url: string): Promise<boolean> {
   return new Promise((resolve) => {
     Alert.alert(
       strings.server.insecureTitle,
-      strings.server.insecureBody(new URL(url).host),
+      strings.server.insecureBody.replace('{host}', new URL(url).host),
       [
         { text: strings.server.cancel, style: 'cancel', onPress: () => resolve(false) },
         { text: strings.server.continueAnyway, onPress: () => resolve(true) },

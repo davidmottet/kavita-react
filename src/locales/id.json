@@ -1,0 +1,61 @@
+{
+  "strings": {
+    "server": {
+      "title": "Server Kavita Anda",
+      "intro": "Masukkan alamat yang Anda gunakan di browser.",
+      "label": "Alamat server",
+      "placeholder": "kavita.example.com",
+      "submit": "Sambungkan",
+      "checking": "Memeriksa…",
+      "invalid": "Alamat tidak valid. Contoh: https://kavita.example.com atau 192.168.1.10:5000",
+      "saveFailed": "Alamat tidak dapat disimpan. Coba lagi.",
+      "continueAnyway": "Tetap lanjutkan",
+      "insecureTitle": "Koneksi tidak dienkripsi",
+      "cancel": "Batalkan",
+      "disclaimer": "Folikko adalah klien tidak resmi dan tidak berafiliasi dengan proyek Kavita.",
+      "privacy": "Kebijakan privasi",
+      "insecureBody": "{host} merespons melalui HTTP. Kata sandi Anda akan dikirim melalui Internet tanpa enkripsi."
+    },
+    "web": {
+      "changeServer": "Ganti server",
+      "retry": "Coba lagi",
+      "reload": "Muat ulang",
+      "offlineBanner": "Offline",
+      "loading": "Menyambungkan ke server",
+      "linkFailed": "Tautan ini tidak dapat dibuka."
+    }
+  },
+  "probe": {
+    "timeout": "Server tidak merespons. Periksa port, Wi-Fi, atau VPN Anda.",
+    "unreachable": "Server tidak dapat dijangkau. Periksa alamat, sertifikat HTTPS, dan izin jaringan lokal, lalu coba lagi.",
+    "protected": "Server ini dilindungi halaman masuk. Jika menggunakan halaman web, lanjutkan untuk masuk di sana. Permintaan kata sandi HTTP (Basic) tidak didukung.",
+    "httpError": "Server merespons dengan kesalahan",
+    "notKavita": "Ada server yang merespons, tetapi bukan Kavita. Periksa port dan jalurnya."
+  },
+  "loadError": {
+    "offline": {
+      "title": "Anda sedang offline",
+      "body": "Halaman akan dimuat ulang segera setelah jaringan kembali."
+    },
+    "timeout": {
+      "title": "Server tidak merespons",
+      "body": "Jika Kavita berada di jaringan lokal Anda, periksa Wi-Fi atau VPN Anda."
+    },
+    "unreachable": {
+      "title": "Server tidak dapat dijangkau",
+      "body": "Pastikan Kavita sedang berjalan dan dapat dijangkau dari jaringan ini."
+    },
+    "certificate": {
+      "title": "Sertifikat HTTPS ditolak",
+      "body": "Perangkat ini tidak memercayai sertifikat server. Sertifikat yang ditandatangani sendiri tidak diterima."
+    },
+    "server": {
+      "title": "Server mengalami masalah",
+      "body": "Kavita atau proksinya tidak dapat merespons saat ini."
+    },
+    "crashed": {
+      "title": "Halaman terus-menerus macet",
+      "body": "Memori mungkin tidak cukup. Coba lagi untuk membukanya kembali."
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "CFBundleDisplayName": "Folikko",
+  "NSLocalNetworkUsageDescription": "האפליקציה Folikko מתחברת לשרת ה-Kavita שלך כשהוא נמצא ברשת המקומית שלך.",
+  "NSCameraUsageDescription": "האפליקציה Folikko משתמשת במצלמה כשמצלמים תמונה להעלאה לשרת ה-Kavita שלך, למשל תמונת כריכה.",
+  "NSMicrophoneUsageDescription": "האפליקציה Folikko משתמשת במיקרופון כשמקליטים סרטון להעלאה לשרת ה-Kavita שלך.",
+  "NSPhotoLibraryAddUsageDescription": "האפליקציה Folikko שומרת תמונה משרת ה-Kavita שלך בספריית התמונות שלך לפי בקשתך."
+}

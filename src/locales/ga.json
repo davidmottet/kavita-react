@@ -1,0 +1,61 @@
+{
+  "strings": {
+    "server": {
+      "title": "Do fhreastalaí Kavita",
+      "intro": "Cuir isteach an seoladh a úsáideann tú i do bhrabhsálaí.",
+      "label": "Seoladh an fhreastalaí",
+      "placeholder": "kavita.example.com",
+      "submit": "Ceangail",
+      "checking": "Á sheiceáil…",
+      "invalid": "Seoladh neamhbhailí. Sampla: https://kavita.example.com nó 192.168.1.10:5000",
+      "saveFailed": "Níorbh fhéidir an seoladh a shábháil. Bain triail eile as.",
+      "continueAnyway": "Lean ort ar aon nós",
+      "insecureTitle": "Ceangal neamhchriptithe",
+      "cancel": "Cealaigh",
+      "disclaimer": "Is cliant neamhoifigiúil é Folikko, gan aon bhaint aige le tionscadal Kavita.",
+      "privacy": "Polasaí príobháideachta",
+      "insecureBody": "Freagraíonn {host} thar HTTP. Seolfar do phasfhocal gan chriptiú thar an Idirlíon."
+    },
+    "web": {
+      "changeServer": "Athraigh freastalaí",
+      "retry": "Bain triail eile as",
+      "reload": "Athlódáil",
+      "offlineBanner": "As líne",
+      "loading": "Ag ceangal leis an bhfreastalaí",
+      "linkFailed": "Níorbh fhéidir an nasc seo a oscailt."
+    }
+  },
+  "probe": {
+    "timeout": "Níl an freastalaí ag freagairt. Seiceáil an port, do Wi-Fi nó do VPN.",
+    "unreachable": "Ní féidir teacht ar an bhfreastalaí. Seiceáil an seoladh, an teastas HTTPS agus an cead don líonra áitiúil, agus bain triail eile as ansin.",
+    "protected": "Tá an freastalaí seo taobh thiar de shíniú isteach. Má úsáideann sé leathanach gréasáin, lean ar aghaidh chun síniú isteach ansin. Ní thacaítear leis an bhfuinneog phasfhocail HTTP (Basic).",
+    "httpError": "D'fhreagair an freastalaí le hearráid",
+    "notKavita": "Tá freastalaí ag freagairt, ach ní Kavita é. Seiceáil an port agus an chonair."
+  },
+  "loadError": {
+    "offline": {
+      "title": "Tá tú as líne",
+      "body": "Athlódálfar an leathanach a luaithe a bheidh an líonra ar ais."
+    },
+    "timeout": {
+      "title": "Níl an freastalaí ag freagairt",
+      "body": "Má tá Kavita ar do líonra áitiúil, seiceáil do Wi-Fi nó do VPN."
+    },
+    "unreachable": {
+      "title": "Ní féidir teacht ar an bhfreastalaí",
+      "body": "Seiceáil go bhfuil Kavita ar siúl agus gur féidir teacht air ón líonra seo."
+    },
+    "certificate": {
+      "title": "Diúltaíodh don teastas HTTPS",
+      "body": "Níl muinín ag an ngléas seo as teastas an fhreastalaí. Ní ghlactar le teastais fhéinsínithe."
+    },
+    "server": {
+      "title": "Tá fadhb ag an bhfreastalaí",
+      "body": "Ní féidir le Kavita ná lena sheachfhreastalaí freagairt faoi láthair."
+    },
+    "crashed": {
+      "title": "Tá an leathanach ag tuairteáil arís is arís eile",
+      "body": "B'fhéidir go bhfuil an chuimhne ag éirí gann. Bain triail eile as chun é a athoscailt."
+    }
+  }
+}

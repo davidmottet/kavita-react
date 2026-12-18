@@ -1,0 +1,61 @@
+{
+  "strings": {
+    "server": {
+      "title": "Kavita-serveren din",
+      "intro": "Skriv inn adressen du bruker i nettleseren.",
+      "label": "Serveradresse",
+      "placeholder": "kavita.example.com",
+      "submit": "Koble til",
+      "checking": "Kontrollerer…",
+      "invalid": "Ugyldig adresse. Eksempel: https://kavita.example.com eller 192.168.1.10:5000",
+      "saveFailed": "Adressen kunne ikke lagres. Prøv igjen.",
+      "continueAnyway": "Fortsett likevel",
+      "insecureTitle": "Ukryptert tilkobling",
+      "cancel": "Avbryt",
+      "disclaimer": "Folikko er en uoffisiell klient uten tilknytning til Kavita-prosjektet.",
+      "privacy": "Personvernerklæring",
+      "insecureBody": "{host} svarer over HTTP. Passordet ditt sendes ukryptert over internett."
+    },
+    "web": {
+      "changeServer": "Bytt server",
+      "retry": "Prøv igjen",
+      "reload": "Last inn på nytt",
+      "offlineBanner": "Frakoblet",
+      "loading": "Kobler til serveren",
+      "linkFailed": "Lenken kunne ikke åpnes."
+    }
+  },
+  "probe": {
+    "timeout": "Serveren svarer ikke. Sjekk porten, Wi-Fi eller VPN.",
+    "unreachable": "Får ikke kontakt med serveren. Sjekk adressen, HTTPS-sertifikatet og tillatelsen for lokalt nettverk, og prøv igjen.",
+    "protected": "Serveren ligger bak en pålogging. Hvis den skjer på en nettside, kan du fortsette og logge på der. Passordvinduet for HTTP (Basic) støttes ikke.",
+    "httpError": "Serveren svarte med en feil",
+    "notKavita": "En server svarer, men det er ikke Kavita. Sjekk porten og banen."
+  },
+  "loadError": {
+    "offline": {
+      "title": "Du er frakoblet",
+      "body": "Siden lastes inn på nytt så snart nettverket er tilbake."
+    },
+    "timeout": {
+      "title": "Serveren svarer ikke",
+      "body": "Hvis Kavita er på det lokale nettverket ditt, sjekk Wi-Fi eller VPN."
+    },
+    "unreachable": {
+      "title": "Får ikke kontakt med serveren",
+      "body": "Sjekk at Kavita kjører og kan nås fra dette nettverket."
+    },
+    "certificate": {
+      "title": "HTTPS-sertifikatet ble avvist",
+      "body": "Denne enheten stoler ikke på serverens sertifikat. Selvsignerte sertifikater godtas ikke."
+    },
+    "server": {
+      "title": "Serveren har et problem",
+      "body": "Kavita eller proxyen foran kan ikke svare akkurat nå."
+    },
+    "crashed": {
+      "title": "Siden krasjer stadig",
+      "body": "Den kan ha gått tom for minne. Prøv igjen for å åpne den på nytt."
+    }
+  }
+}

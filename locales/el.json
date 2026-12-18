@@ -1,0 +1,7 @@
+{
+  "CFBundleDisplayName": "Folikko",
+  "NSLocalNetworkUsageDescription": "Το Folikko συνδέεται στον διακομιστή Kavita σας όταν αυτός βρίσκεται στο τοπικό σας δίκτυο.",
+  "NSCameraUsageDescription": "Το Folikko χρησιμοποιεί την κάμερα όταν τραβάτε φωτογραφία για να τη στείλετε στον διακομιστή Kavita σας, για παράδειγμα μια εικόνα εξωφύλλου.",
+  "NSMicrophoneUsageDescription": "Το Folikko χρησιμοποιεί το μικρόφωνο όταν τραβάτε βίντεο για να το στείλετε στον διακομιστή Kavita σας.",
+  "NSPhotoLibraryAddUsageDescription": "Το Folikko αποθηκεύει μια εικόνα από τον διακομιστή Kavita σας στη βιβλιοθήκη φωτογραφιών σας όταν το ζητήσετε."
+}

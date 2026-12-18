@@ -1,0 +1,61 @@
+{
+  "strings": {
+    "server": {
+      "title": "내 Kavita 서버",
+      "intro": "브라우저에서 사용하는 주소를 입력하세요.",
+      "label": "서버 주소",
+      "placeholder": "kavita.example.com",
+      "submit": "연결",
+      "checking": "확인 중…",
+      "invalid": "주소가 올바르지 않습니다. 예: https://kavita.example.com 또는 192.168.1.10:5000",
+      "saveFailed": "주소를 저장할 수 없습니다. 다시 시도하세요.",
+      "continueAnyway": "그래도 계속",
+      "insecureTitle": "암호화되지 않은 연결",
+      "cancel": "취소",
+      "disclaimer": "Folikko는 비공식 클라이언트이며 Kavita 프로젝트와 관련이 없습니다.",
+      "privacy": "개인정보 처리방침",
+      "insecureBody": "{host} 서버가 HTTP로 응답합니다. 암호가 암호화되지 않은 상태로 인터넷을 통해 전송됩니다."
+    },
+    "web": {
+      "changeServer": "서버 변경",
+      "retry": "다시 시도",
+      "reload": "새로 고침",
+      "offlineBanner": "오프라인",
+      "loading": "서버에 연결하는 중",
+      "linkFailed": "이 링크를 열 수 없습니다."
+    }
+  },
+  "probe": {
+    "timeout": "서버가 응답하지 않습니다. 포트, Wi-Fi 또는 VPN을 확인하세요.",
+    "unreachable": "서버에 연결할 수 없습니다. 주소, HTTPS 인증서, 로컬 네트워크 접근 권한을 확인한 다음 다시 시도하세요.",
+    "protected": "이 서버는 로그인으로 보호되어 있습니다. 웹 페이지에서 로그인하는 방식이라면 계속 진행하여 해당 페이지에서 로그인하세요. HTTP (Basic) 암호 입력 창은 지원되지 않습니다.",
+    "httpError": "서버가 오류로 응답했습니다",
+    "notKavita": "서버가 응답하지만 Kavita가 아닙니다. 포트와 경로를 확인하세요."
+  },
+  "loadError": {
+    "offline": {
+      "title": "오프라인 상태입니다",
+      "body": "네트워크가 다시 연결되면 페이지가 바로 새로 고쳐집니다."
+    },
+    "timeout": {
+      "title": "서버가 응답하지 않습니다",
+      "body": "Kavita가 로컬 네트워크에 있다면 Wi-Fi 또는 VPN을 확인하세요."
+    },
+    "unreachable": {
+      "title": "서버에 연결할 수 없습니다",
+      "body": "Kavita가 실행 중이고 이 네트워크에서 접근할 수 있는지 확인하세요."
+    },
+    "certificate": {
+      "title": "HTTPS 인증서가 거부되었습니다",
+      "body": "이 기기는 서버 인증서를 신뢰하지 않습니다. 자체 서명된 인증서는 허용되지 않습니다."
+    },
+    "server": {
+      "title": "서버에 문제가 있습니다",
+      "body": "Kavita 또는 프록시가 지금 응답할 수 없습니다."
+    },
+    "crashed": {
+      "title": "페이지가 계속 중단됩니다",
+      "body": "메모리가 부족할 수 있습니다. 다시 시도하여 페이지를 다시 여세요."
+    }
+  }
+}

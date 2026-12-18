@@ -1,0 +1,61 @@
+{
+  "strings": {
+    "server": {
+      "title": "Jūsų „Kavita“ serveris",
+      "intro": "Įveskite adresą, kurį naudojate naršyklėje.",
+      "label": "Serverio adresas",
+      "placeholder": "kavita.example.com",
+      "submit": "Prisijungti",
+      "checking": "Tikrinama…",
+      "invalid": "Netinkamas adresas. Pavyzdys: https://kavita.example.com arba 192.168.1.10:5000",
+      "saveFailed": "Nepavyko išsaugoti adreso. Bandykite dar kartą.",
+      "continueAnyway": "Vis tiek tęsti",
+      "insecureTitle": "Nešifruotas ryšys",
+      "cancel": "Atšaukti",
+      "disclaimer": "„Folikko“ yra neoficialus klientas, nesusijęs su „Kavita“ projektu.",
+      "privacy": "Privatumo politika",
+      "insecureBody": "{host} atsako per HTTP. Jūsų slaptažodis internetu bus siunčiamas nešifruotas."
+    },
+    "web": {
+      "changeServer": "Keisti serverį",
+      "retry": "Bandyti dar kartą",
+      "reload": "Įkelti iš naujo",
+      "offlineBanner": "Nėra ryšio",
+      "loading": "Jungiamasi prie serverio",
+      "linkFailed": "Nepavyko atidaryti šios nuorodos."
+    }
+  },
+  "probe": {
+    "timeout": "Serveris neatsako. Patikrinkite prievadą, „Wi-Fi“ arba VPN.",
+    "unreachable": "Serveris nepasiekiamas. Patikrinkite adresą, HTTPS sertifikatą ir vietinio tinklo leidimą, tada bandykite dar kartą.",
+    "protected": "Šis serveris apsaugotas prisijungimu. Jei jungiamasi per tinklalapį, tęskite ir prisijunkite jame. HTTP (Basic) slaptažodžio užklausa nepalaikoma.",
+    "httpError": "Serveris grąžino klaidą",
+    "notKavita": "Serveris atsako, bet tai ne „Kavita“. Patikrinkite prievadą ir kelią."
+  },
+  "loadError": {
+    "offline": {
+      "title": "Nesate prisijungę prie tinklo",
+      "body": "Puslapis bus įkeltas iš naujo, kai tik atsiras ryšys."
+    },
+    "timeout": {
+      "title": "Serveris neatsako",
+      "body": "Jei „Kavita“ veikia jūsų vietiniame tinkle, patikrinkite „Wi-Fi“ arba VPN."
+    },
+    "unreachable": {
+      "title": "Serveris nepasiekiamas",
+      "body": "Patikrinkite, ar „Kavita“ veikia ir yra pasiekiama iš šio tinklo."
+    },
+    "certificate": {
+      "title": "HTTPS sertifikatas atmestas",
+      "body": "Šis įrenginys nepasitiki serverio sertifikatu. Savarankiškai pasirašyti sertifikatai nepriimami."
+    },
+    "server": {
+      "title": "Serverio problema",
+      "body": "„Kavita“ arba jos tarpinis serveris šiuo metu negali atsakyti."
+    },
+    "crashed": {
+      "title": "Puslapio veikimas nuolat sutrinka",
+      "body": "Galbūt jam trūksta atminties. Bandykite dar kartą, kad atidarytumėte jį iš naujo."
+    }
+  }
+}

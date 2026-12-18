@@ -1,0 +1,61 @@
+{
+  "strings": {
+    "server": {
+      "title": "Vaš Kavita poslužitelj",
+      "intro": "Unesite adresu koju koristite u pregledniku.",
+      "label": "Adresa poslužitelja",
+      "placeholder": "kavita.example.com",
+      "submit": "Spoji se",
+      "checking": "Provjera…",
+      "invalid": "Neispravna adresa. Primjer: https://kavita.example.com ili 192.168.1.10:5000",
+      "saveFailed": "Adresu nije moguće spremiti. Pokušajte ponovno.",
+      "continueAnyway": "Svejedno nastavi",
+      "insecureTitle": "Nešifrirana veza",
+      "cancel": "Poništi",
+      "disclaimer": "Folikko je neslužbeni klijent i nije povezan s projektom Kavita.",
+      "privacy": "Pravila o privatnosti",
+      "insecureBody": "{host} odgovara putem HTTP-a. Vaša će lozinka internetom putovati nešifrirana."
+    },
+    "web": {
+      "changeServer": "Promijeni poslužitelj",
+      "retry": "Pokušaj ponovno",
+      "reload": "Ponovno učitaj",
+      "offlineBanner": "Izvan mreže",
+      "loading": "Spajanje na poslužitelj",
+      "linkFailed": "Ovaj link nije moguće otvoriti."
+    }
+  },
+  "probe": {
+    "timeout": "Poslužitelj ne odgovara. Provjerite port, Wi-Fi ili VPN.",
+    "unreachable": "Poslužitelj nije dostupan. Provjerite adresu, HTTPS certifikat i dozvolu za pristup lokalnoj mreži pa pokušajte ponovno.",
+    "protected": "Ovaj je poslužitelj zaštićen prijavom. Ako se prijava obavlja putem web-stranice, nastavite i prijavite se ondje. Upit za lozinku HTTP (Basic) nije podržan.",
+    "httpError": "Poslužitelj je vratio pogrešku",
+    "notKavita": "Poslužitelj odgovara, ali to nije Kavita. Provjerite port i putanju."
+  },
+  "loadError": {
+    "offline": {
+      "title": "Niste na mreži",
+      "body": "Stranica će se ponovno učitati čim se mreža vrati."
+    },
+    "timeout": {
+      "title": "Poslužitelj ne odgovara",
+      "body": "Ako je Kavita na vašoj lokalnoj mreži, provjerite Wi-Fi ili VPN."
+    },
+    "unreachable": {
+      "title": "Poslužitelj nije dostupan",
+      "body": "Provjerite je li Kavita pokrenuta i dostupna s ove mreže."
+    },
+    "certificate": {
+      "title": "HTTPS certifikat odbijen",
+      "body": "Ovaj uređaj ne vjeruje certifikatu poslužitelja. Samopotpisani certifikati nisu prihvaćeni."
+    },
+    "server": {
+      "title": "Problem s poslužiteljem",
+      "body": "Kavita ili njezin proxy trenutačno ne može odgovoriti."
+    },
+    "crashed": {
+      "title": "Stranica se stalno ruši",
+      "body": "Možda joj ponestaje memorije. Pokušajte ponovno kako biste je opet otvorili."
+    }
+  }
+}

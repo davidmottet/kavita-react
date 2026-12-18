@@ -1,0 +1,61 @@
+{
+  "strings": {
+    "server": {
+      "title": "Váš server Kavita",
+      "intro": "Zadejte adresu, kterou používáte v prohlížeči.",
+      "label": "Adresa serveru",
+      "placeholder": "kavita.example.com",
+      "submit": "Připojit",
+      "checking": "Ověřování…",
+      "invalid": "Neplatná adresa. Příklad: https://kavita.example.com nebo 192.168.1.10:5000",
+      "saveFailed": "Adresu se nepodařilo uložit. Zkuste to znovu.",
+      "continueAnyway": "Přesto pokračovat",
+      "insecureTitle": "Nešifrované připojení",
+      "cancel": "Zrušit",
+      "disclaimer": "Folikko je neoficiální klient, který není spojen s projektem Kavita.",
+      "privacy": "Zásady ochrany osobních údajů",
+      "insecureBody": "{host} odpovídá přes HTTP. Vaše heslo se bude po internetu přenášet nešifrovaně."
+    },
+    "web": {
+      "changeServer": "Změnit server",
+      "retry": "Zkusit znovu",
+      "reload": "Načíst znovu",
+      "offlineBanner": "Offline",
+      "loading": "Připojování k serveru",
+      "linkFailed": "Tento odkaz se nepodařilo otevřít."
+    }
+  },
+  "probe": {
+    "timeout": "Server neodpovídá. Zkontrolujte port, Wi-Fi nebo VPN.",
+    "unreachable": "Server je nedostupný. Zkontrolujte adresu, certifikát HTTPS a oprávnění k přístupu k místní síti a zkuste to znovu.",
+    "protected": "Tento server je chráněn přihlášením. Pokud probíhá přes webovou stránku, pokračujte a přihlaste se na ní. Výzva k zadání hesla HTTP (Basic) není podporována.",
+    "httpError": "Server odpověděl chybou",
+    "notKavita": "Server odpovídá, ale není to Kavita. Zkontrolujte port a cestu."
+  },
+  "loadError": {
+    "offline": {
+      "title": "Jste offline",
+      "body": "Stránka se načte znovu, jakmile bude síť opět dostupná."
+    },
+    "timeout": {
+      "title": "Server neodpovídá",
+      "body": "Pokud Kavita běží ve vaší místní síti, zkontrolujte Wi-Fi nebo VPN."
+    },
+    "unreachable": {
+      "title": "Server je nedostupný",
+      "body": "Zkontrolujte, zda Kavita běží a je z této sítě dostupná."
+    },
+    "certificate": {
+      "title": "Certifikát HTTPS byl odmítnut",
+      "body": "Toto zařízení nedůvěřuje certifikátu serveru. Certifikáty s vlastním podpisem nejsou přijímány."
+    },
+    "server": {
+      "title": "Server má potíže",
+      "body": "Kavita nebo její proxy server teď nemůže odpovědět."
+    },
+    "crashed": {
+      "title": "Stránka opakovaně padá",
+      "body": "Možná jí dochází paměť. Zkuste ji otevřít znovu."
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "strings": {
+    "server": {
+      "title": "Az Ön Kavita-szervere",
+      "intro": "Adja meg a böngészőben használt címet.",
+      "label": "Szerver címe",
+      "placeholder": "kavita.example.com",
+      "submit": "Csatlakozás",
+      "checking": "Ellenőrzés…",
+      "invalid": "Érvénytelen cím. Példa: https://kavita.example.com vagy 192.168.1.10:5000",
+      "saveFailed": "A címet nem sikerült menteni. Próbálja újra.",
+      "continueAnyway": "Folytatás mindenképp",
+      "insecureTitle": "Titkosítatlan kapcsolat",
+      "cancel": "Mégsem",
+      "disclaimer": "A Folikko nem hivatalos kliens, és nem áll kapcsolatban a Kavita projekttel.",
+      "privacy": "Adatvédelmi irányelvek",
+      "insecureBody": "A(z) {host} HTTP-n keresztül válaszol. A jelszava titkosítatlanul halad át az interneten."
+    },
+    "web": {
+      "changeServer": "Szerverváltás",
+      "retry": "Újrapróbálkozás",
+      "reload": "Újratöltés",
+      "offlineBanner": "Offline",
+      "loading": "Csatlakozás a szerverhez",
+      "linkFailed": "A hivatkozást nem sikerült megnyitni."
+    }
+  },
+  "probe": {
+    "timeout": "A szerver nem válaszol. Ellenőrizze a portot, a Wi-Fi-t vagy a VPN-t.",
+    "unreachable": "A szerver nem érhető el. Ellenőrizze a címet, a HTTPS-tanúsítványt és a helyi hálózati engedélyt, majd próbálja újra.",
+    "protected": "Ezt a szervert bejelentkezés védi. Ha ez weboldalon történik, folytassa, és jelentkezzen be ott. A HTTP (Basic) jelszókérés nem támogatott.",
+    "httpError": "A szerver hibával válaszolt",
+    "notKavita": "Egy szerver válaszol, de az nem a Kavita. Ellenőrizze a portot és az elérési utat."
+  },
+  "loadError": {
+    "offline": {
+      "title": "Ön offline állapotban van",
+      "body": "Az oldal újratöltődik, amint a hálózat ismét elérhető."
+    },
+    "timeout": {
+      "title": "A szerver nem válaszol",
+      "body": "Ha a Kavita a helyi hálózatán fut, ellenőrizze a Wi-Fi-t vagy a VPN-t."
+    },
+    "unreachable": {
+      "title": "A szerver nem érhető el",
+      "body": "Ellenőrizze, hogy a Kavita fut-e, és elérhető-e erről a hálózatról."
+    },
+    "certificate": {
+      "title": "HTTPS-tanúsítvány elutasítva",
+      "body": "Ez az eszköz nem bízik meg a szerver tanúsítványában. Az önaláírt tanúsítványokat a rendszer nem fogadja el."
+    },
+    "server": {
+      "title": "Hiba történt a szerveren",
+      "body": "A Kavita vagy a proxyja jelenleg nem tud válaszolni."
+    },
+    "crashed": {
+      "title": "Az oldal folyamatosan összeomlik",
+      "body": "Lehet, hogy elfogy a memória. Próbálja újra az oldal ismételt megnyitásához."
+    }
+  }
+}

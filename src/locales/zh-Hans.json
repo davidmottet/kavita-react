@@ -1,0 +1,61 @@
+{
+  "strings": {
+    "server": {
+      "title": "你的 Kavita 服务器",
+      "intro": "请输入你在浏览器中使用的地址。",
+      "label": "服务器地址",
+      "placeholder": "kavita.example.com",
+      "submit": "连接",
+      "checking": "正在检查…",
+      "invalid": "地址无效。示例：https://kavita.example.com 或 192.168.1.10:5000",
+      "saveFailed": "无法保存地址，请重试。",
+      "continueAnyway": "仍然继续",
+      "insecureTitle": "未加密的连接",
+      "cancel": "取消",
+      "disclaimer": "Folikko 是非官方客户端，与 Kavita 项目无关联。",
+      "privacy": "隐私政策",
+      "insecureBody": "{host} 通过 HTTP 响应。你的密码将以未加密的方式在互联网上传输。"
+    },
+    "web": {
+      "changeServer": "更换服务器",
+      "retry": "重试",
+      "reload": "重新载入",
+      "offlineBanner": "离线",
+      "loading": "正在连接服务器",
+      "linkFailed": "无法打开此链接。"
+    }
+  },
+  "probe": {
+    "timeout": "服务器没有响应。请检查端口、Wi-Fi 或 VPN。",
+    "unreachable": "无法连接服务器。请检查地址、HTTPS 证书和本地网络权限，然后重试。",
+    "protected": "此服务器受登录保护。如果使用网页登录，请继续并在该网页中登录。不支持 HTTP (Basic) 密码提示框。",
+    "httpError": "服务器返回了错误",
+    "notKavita": "有服务器响应，但不是 Kavita。请检查端口和路径。"
+  },
+  "loadError": {
+    "offline": {
+      "title": "你处于离线状态",
+      "body": "网络恢复后，页面会立即重新载入。"
+    },
+    "timeout": {
+      "title": "服务器没有响应",
+      "body": "如果 Kavita 位于你的本地网络，请检查 Wi-Fi 或 VPN。"
+    },
+    "unreachable": {
+      "title": "无法连接服务器",
+      "body": "请确认 Kavita 正在运行，并且可从此网络访问。"
+    },
+    "certificate": {
+      "title": "HTTPS 证书被拒绝",
+      "body": "此设备不信任该服务器的证书。不接受自签名证书。"
+    },
+    "server": {
+      "title": "服务器出现问题",
+      "body": "Kavita 或其代理目前无法响应。"
+    },
+    "crashed": {
+      "title": "页面反复崩溃",
+      "body": "可能是内存不足。请重试以重新打开页面。"
+    }
+  }
+}

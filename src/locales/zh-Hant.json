@@ -1,0 +1,61 @@
+{
+  "strings": {
+    "server": {
+      "title": "你的 Kavita 伺服器",
+      "intro": "請輸入你在瀏覽器中使用的位址。",
+      "label": "伺服器位址",
+      "placeholder": "kavita.example.com",
+      "submit": "連線",
+      "checking": "正在檢查…",
+      "invalid": "位址無效。範例：https://kavita.example.com 或 192.168.1.10:5000",
+      "saveFailed": "無法儲存位址，請再試一次。",
+      "continueAnyway": "仍要繼續",
+      "insecureTitle": "未加密的連線",
+      "cancel": "取消",
+      "disclaimer": "Folikko 是非官方用戶端，與 Kavita 專案無關。",
+      "privacy": "隱私權政策",
+      "insecureBody": "{host} 以 HTTP 回應。你的密碼將在未加密的情況下透過網際網路傳輸。"
+    },
+    "web": {
+      "changeServer": "更換伺服器",
+      "retry": "再試一次",
+      "reload": "重新載入",
+      "offlineBanner": "離線",
+      "loading": "正在連線到伺服器",
+      "linkFailed": "無法打開此連結。"
+    }
+  },
+  "probe": {
+    "timeout": "伺服器沒有回應。請檢查連接埠、Wi-Fi 或 VPN。",
+    "unreachable": "無法連線到伺服器。請檢查位址、HTTPS 憑證和區域網路權限，然後再試一次。",
+    "protected": "此伺服器受登入保護。如果是透過網頁登入，請繼續並在該網頁登入。不支援 HTTP (Basic) 密碼提示視窗。",
+    "httpError": "伺服器回應了錯誤",
+    "notKavita": "有伺服器回應，但不是 Kavita。請檢查連接埠和路徑。"
+  },
+  "loadError": {
+    "offline": {
+      "title": "你目前離線",
+      "body": "網路恢復後，頁面會立即重新載入。"
+    },
+    "timeout": {
+      "title": "伺服器沒有回應",
+      "body": "如果 Kavita 位於你的區域網路，請檢查 Wi-Fi 或 VPN。"
+    },
+    "unreachable": {
+      "title": "無法連線到伺服器",
+      "body": "請確認 Kavita 正在執行，且可從此網路連線。"
+    },
+    "certificate": {
+      "title": "HTTPS 憑證遭拒",
+      "body": "此裝置不信任伺服器的憑證。不接受自簽憑證。"
+    },
+    "server": {
+      "title": "伺服器發生問題",
+      "body": "Kavita 或其代理伺服器目前無法回應。"
+    },
+    "crashed": {
+      "title": "頁面不斷當機",
+      "body": "可能是記憶體不足。請再試一次以重新打開頁面。"
+    }
+  }
+}

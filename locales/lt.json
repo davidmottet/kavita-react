@@ -1,0 +1,7 @@
+{
+  "CFBundleDisplayName": "Folikko",
+  "NSLocalNetworkUsageDescription": "„Folikko“ jungiasi prie jūsų „Kavita“ serverio, kai jis yra jūsų vietiniame tinkle.",
+  "NSCameraUsageDescription": "„Folikko“ naudoja kamerą, kai fotografuojate norėdami įkelti nuotrauką į savo „Kavita“ serverį, pavyzdžiui, viršelį.",
+  "NSMicrophoneUsageDescription": "„Folikko“ naudoja mikrofoną, kai įrašote vaizdo įrašą, kurį norite įkelti į savo „Kavita“ serverį.",
+  "NSPhotoLibraryAddUsageDescription": "„Folikko“ jūsų prašymu išsaugo vaizdą iš jūsų „Kavita“ serverio nuotraukų bibliotekoje."
+}

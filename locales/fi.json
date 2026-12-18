@@ -1,0 +1,7 @@
+{
+  "CFBundleDisplayName": "Folikko",
+  "NSLocalNetworkUsageDescription": "Folikko muodostaa yhteyden Kavita-palvelimeesi, kun se on lähiverkossasi.",
+  "NSCameraUsageDescription": "Folikko käyttää kameraa, kun otat kuvan lähetettäväksi Kavita-palvelimellesi, esimerkiksi kansikuvan.",
+  "NSMicrophoneUsageDescription": "Folikko käyttää mikrofonia, kun kuvaat videon lähetettäväksi Kavita-palvelimellesi.",
+  "NSPhotoLibraryAddUsageDescription": "Folikko tallentaa kuvan Kavita-palvelimeltasi kuvakirjastoosi, kun pyydät sitä."
+}

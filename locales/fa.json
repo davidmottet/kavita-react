@@ -1,0 +1,7 @@
+{
+  "CFBundleDisplayName": "Folikko",
+  "NSLocalNetworkUsageDescription": "برنامهٔ Folikko وقتی سرور Kavita شما در شبکهٔ محلی‌تان باشد به آن وصل می‌شود.",
+  "NSCameraUsageDescription": "برنامهٔ Folikko هنگام گرفتن عکس برای بارگذاری در سرور Kavita شما، مثلاً تصویر جلد، از دوربین استفاده می‌کند.",
+  "NSMicrophoneUsageDescription": "برنامهٔ Folikko هنگام ضبط ویدیو برای بارگذاری در سرور Kavita شما از میکروفون استفاده می‌کند.",
+  "NSPhotoLibraryAddUsageDescription": "برنامهٔ Folikko هر وقت بخواهید، تصویری را از سرور Kavita شما در کتابخانهٔ عکس‌هایتان ذخیره می‌کند."
+}

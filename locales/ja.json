@@ -1,0 +1,7 @@
+{
+  "CFBundleDisplayName": "Folikko",
+  "NSLocalNetworkUsageDescription": "Folikkoは、Kavitaサーバーがローカルネットワーク上にある場合に、そのサーバーに接続します。",
+  "NSCameraUsageDescription": "Folikkoは、表紙画像など、Kavitaサーバーにアップロードする写真を撮影するときにカメラを使用します。",
+  "NSMicrophoneUsageDescription": "Folikkoは、Kavitaサーバーにアップロードするビデオを撮影するときにマイクを使用します。",
+  "NSPhotoLibraryAddUsageDescription": "Folikkoは、保存を選択したときに、Kavitaサーバーの画像を写真ライブラリに保存します。"
+}

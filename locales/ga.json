@@ -1,0 +1,7 @@
+{
+  "CFBundleDisplayName": "Folikko",
+  "NSLocalNetworkUsageDescription": "Ceanglaíonn Folikko le do fhreastalaí Kavita nuair a bhíonn sé ar do líonra áitiúil.",
+  "NSCameraUsageDescription": "Úsáideann Folikko an ceamara nuair a ghlacann tú grianghraf le huaslódáil chuig do fhreastalaí Kavita, íomhá chlúdaigh mar shampla.",
+  "NSMicrophoneUsageDescription": "Úsáideann Folikko an micreafón nuair a thaifeadann tú físeán le huaslódáil chuig do fhreastalaí Kavita.",
+  "NSPhotoLibraryAddUsageDescription": "Sábhálann Folikko íomhá ó do fhreastalaí Kavita i do leabharlann grianghraf nuair a iarrann tú air."
+}

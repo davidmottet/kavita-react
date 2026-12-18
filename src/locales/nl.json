@@ -1,0 +1,61 @@
+{
+  "strings": {
+    "server": {
+      "title": "Je Kavita-server",
+      "intro": "Voer het adres in dat je in je browser gebruikt.",
+      "label": "Serveradres",
+      "placeholder": "kavita.example.com",
+      "submit": "Verbind",
+      "checking": "Controleren…",
+      "invalid": "Ongeldig adres. Voorbeeld: https://kavita.example.com of 192.168.1.10:5000",
+      "saveFailed": "Het adres kon niet worden bewaard. Probeer het opnieuw.",
+      "continueAnyway": "Ga toch door",
+      "insecureTitle": "Onversleutelde verbinding",
+      "cancel": "Annuleer",
+      "disclaimer": "Folikko is een onofficiële client en is niet verbonden aan het Kavita-project.",
+      "privacy": "Privacybeleid",
+      "insecureBody": "{host} antwoordt via HTTP. Je wachtwoord wordt onversleuteld over het internet verstuurd."
+    },
+    "web": {
+      "changeServer": "Wijzig server",
+      "retry": "Probeer opnieuw",
+      "reload": "Laad opnieuw",
+      "offlineBanner": "Offline",
+      "loading": "Verbinden met de server",
+      "linkFailed": "Deze link kon niet worden geopend."
+    }
+  },
+  "probe": {
+    "timeout": "De server reageert niet. Controleer de poort, je wifi of je VPN.",
+    "unreachable": "Server onbereikbaar. Controleer het adres, het HTTPS-certificaat en de toestemming voor het lokale netwerk en probeer het opnieuw.",
+    "protected": "Deze server zit achter een inlogstap. Als dat een webpagina is, ga dan door om daar in te loggen. Het HTTP-wachtwoordvenster (Basic) wordt niet ondersteund.",
+    "httpError": "De server antwoordde met een fout",
+    "notKavita": "Er antwoordt een server, maar het is geen Kavita. Controleer de poort en het pad."
+  },
+  "loadError": {
+    "offline": {
+      "title": "Je bent offline",
+      "body": "De pagina wordt opnieuw geladen zodra er weer verbinding is."
+    },
+    "timeout": {
+      "title": "De server reageert niet",
+      "body": "Als Kavita in je lokale netwerk staat, controleer dan je wifi of je VPN."
+    },
+    "unreachable": {
+      "title": "Server onbereikbaar",
+      "body": "Controleer of Kavita actief is en bereikbaar is vanaf dit netwerk."
+    },
+    "certificate": {
+      "title": "HTTPS-certificaat geweigerd",
+      "body": "Dit apparaat vertrouwt het servercertificaat niet. Zelfondertekende certificaten worden niet geaccepteerd."
+    },
+    "server": {
+      "title": "De server heeft een probleem",
+      "body": "Kavita of de proxy ervoor kan nu niet antwoorden."
+    },
+    "crashed": {
+      "title": "De pagina blijft crashen",
+      "body": "Mogelijk is er te weinig geheugen. Probeer het opnieuw om de pagina weer te openen."
+    }
+  }
+}

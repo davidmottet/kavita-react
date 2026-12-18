@@ -1,0 +1,7 @@
+{
+  "CFBundleDisplayName": "Folikko",
+  "NSLocalNetworkUsageDescription": "當你的 Kavita 伺服器位於區域網路時，Folikko 會連線到該伺服器。",
+  "NSCameraUsageDescription": "當你拍攝照片（例如封面圖片）以上傳到 Kavita 伺服器時，Folikko 會使用相機。",
+  "NSMicrophoneUsageDescription": "當你錄製影片以上傳到 Kavita 伺服器時，Folikko 會使用麥克風。",
+  "NSPhotoLibraryAddUsageDescription": "當你要求時，Folikko 會將 Kavita 伺服器的影像儲存到你的照片圖庫。"
+}

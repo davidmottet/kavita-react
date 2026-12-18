@@ -1,0 +1,7 @@
+{
+  "CFBundleDisplayName": "Folikko",
+  "NSLocalNetworkUsageDescription": "আপোনাৰ Kavita ছাৰ্ভাৰ আপোনাৰ স্থানীয় নেটৱৰ্কত থাকিলে Folikko এপটোৱে তাৰ সৈতে সংযোগ কৰে।",
+  "NSCameraUsageDescription": "আপুনি আপোনাৰ Kavita ছাৰ্ভাৰত আপল'ড কৰিবলৈ ফটো তোলোঁতে, যেনে বেটুপাতৰ ছবি, Folikko এপটোৱে কেমেৰা ব্যৱহাৰ কৰে।",
+  "NSMicrophoneUsageDescription": "আপুনি আপোনাৰ Kavita ছাৰ্ভাৰত আপল'ড কৰিবলৈ ভিডিঅ' ৰেকৰ্ড কৰোঁতে Folikko এপটোৱে মাইক্ৰ'ফোন ব্যৱহাৰ কৰে।",
+  "NSPhotoLibraryAddUsageDescription": "আপুনি বিচাৰিলে Folikko এপটোৱে আপোনাৰ Kavita ছাৰ্ভাৰৰ পৰা এখন ছবি আপোনাৰ ফটো লাইব্ৰেৰীত সংৰক্ষণ কৰে।"
+}

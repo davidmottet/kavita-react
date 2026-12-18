@@ -14,7 +14,8 @@ export type Messages = {
       saveFailed: string;
       continueAnyway: string;
       insecureTitle: string;
-      insecureBody: (host: string) => string;
+      /** Contient le repère {host}. */
+      insecureBody: string;
       cancel: string;
       disclaimer: string;
       privacy: string;

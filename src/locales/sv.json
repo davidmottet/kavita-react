@@ -1,0 +1,61 @@
+{
+  "strings": {
+    "server": {
+      "title": "Din Kavita-server",
+      "intro": "Ange adressen du använder i webbläsaren.",
+      "label": "Serveradress",
+      "placeholder": "kavita.example.com",
+      "submit": "Anslut",
+      "checking": "Kontrollerar…",
+      "invalid": "Ogiltig adress. Exempel: https://kavita.example.com eller 192.168.1.10:5000",
+      "saveFailed": "Adressen kunde inte sparas. Försök igen.",
+      "continueAnyway": "Fortsätt ändå",
+      "insecureTitle": "Okrypterad anslutning",
+      "cancel": "Avbryt",
+      "disclaimer": "Folikko är en inofficiell klient utan koppling till Kavita-projektet.",
+      "privacy": "Integritetspolicy",
+      "insecureBody": "{host} svarar över HTTP. Ditt lösenord skickas okrypterat över internet."
+    },
+    "web": {
+      "changeServer": "Byt server",
+      "retry": "Försök igen",
+      "reload": "Läs in igen",
+      "offlineBanner": "Offline",
+      "loading": "Ansluter till servern",
+      "linkFailed": "Det gick inte att öppna länken."
+    }
+  },
+  "probe": {
+    "timeout": "Servern svarar inte. Kontrollera porten, ditt Wi-Fi eller din VPN.",
+    "unreachable": "Servern kan inte nås. Kontrollera adressen, HTTPS-certifikatet och behörigheten för lokalt nätverk och försök sedan igen.",
+    "protected": "Servern ligger bakom en inloggning. Om den sker via en webbsida fortsätter du och loggar in där. Lösenordsrutan för HTTP (Basic) stöds inte.",
+    "httpError": "Servern svarade med ett fel",
+    "notKavita": "En server svarar, men det är inte Kavita. Kontrollera porten och sökvägen."
+  },
+  "loadError": {
+    "offline": {
+      "title": "Du är offline",
+      "body": "Sidan läses in igen så snart nätverket är tillbaka."
+    },
+    "timeout": {
+      "title": "Servern svarar inte",
+      "body": "Om Kavita finns i ditt lokala nätverk kontrollerar du ditt Wi-Fi eller din VPN."
+    },
+    "unreachable": {
+      "title": "Servern kan inte nås",
+      "body": "Kontrollera att Kavita är igång och kan nås från det här nätverket."
+    },
+    "certificate": {
+      "title": "HTTPS-certifikatet avvisades",
+      "body": "Den här enheten litar inte på serverns certifikat. Självsignerade certifikat godkänns inte."
+    },
+    "server": {
+      "title": "Servern har problem",
+      "body": "Kavita eller dess proxy kan inte svara just nu."
+    },
+    "crashed": {
+      "title": "Sidan kraschar gång på gång",
+      "body": "Minnet kan ha tagit slut. Försök igen för att öppna den på nytt."
+    }
+  }
+}
